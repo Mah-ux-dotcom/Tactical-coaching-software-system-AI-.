@@ -1,0 +1,20 @@
+// Does the engine agree with basic football? Run: node test/principles.js
+const E=require('../game/engine.js'),assert=require('assert');let n=0;const ok=(m,c)=>{console.log(c?'ok  ':'FAIL',m);if(!c)n++};
+const P=(id,side,x,y,o={})=>({id,side,role:'x',x,y,vx:0,vy:0,spd:7.4,ctl:.5,tkl:.5,stun:0,...o}),K=P('K','D',102,34,{keeper:true,spd:5});
+const S=(players,o={})=>({players,holder:'A0',beat:0,beats:4,obj:{type:'goal'},lane:[.5,67.5],done:null,...o});
+const s=E.build('ov',3);const a=E.quickAttack(s,E.rng(1)),d=E.quickDefend(s,E.rng(2));
+assert.deepStrictEqual(E.resolve(s,{...a,...d},E.rng(9)),E.resolve(s,{...a,...d},E.rng(9)));ok('same seed gives the same result',true);
+ok('closer shots are better',E.xg(S([K]),97,34)>E.xg(S([K]),87,34)&&E.xg(S([K]),87,34)>E.xg(S([K]),75,34));
+ok('central shots beat wide ones',E.xg(S([K]),94,34)>E.xg(S([K]),94,16));
+ok('a blocker lowers the chance',E.xg(S([K,P('D0','D',90,34)]),86,34)<.6*E.xg(S([K]),86,34));
+const lane=y=>E.lane(S([P('A0','A',50,20),P('D0','D',50,y)]),{x:50,y:20},{x:50,y:40});ok('a defender in the lane makes a pass risky',lane(30)<.5);
+ok('a clear lane is safer',E.lane(S([P('D0','D',62,30)]),{x:50,y:20},{x:50,y:40})>.85);
+const play=(st,g=1200)=>{let t=0;for(let i=0;i<g;i++){const R=E.rng(i*31+7);let z=st;while(!z.done)z=E.resolve(z,{...E.quickAttack(z,R),...(E.outfield(z,'D').length?E.quickDefend(z,R):{})},R).state;t+=E.worth(z,z.done)}return t/g};
+const A0=P('A0','A',76,30),A1=P('A1','A',78,40),D0=P('D0','D',84,33);
+const one=play(S([A0,D0,K])),two=play(S([A0,A1,D0,K]));ok(`2v1 beats 1v1 (${two.toFixed(3)} v ${one.toFixed(3)})`,two>one*1.15);
+const even=play(S([A0,A1,D0,P('D1','D',85,39),K]));ok(`2v1 beats 2v2 (${even.toFixed(3)})`,two>even*1.1);
+const win=(o,v)=>{let t=0;for(let i=0;i<400;i++){const r=E.resolve(S([P('A0','A',80,30,{vx:v}),P('D0','D',83,30.5),K]),{A0:{t:'move',x:86,y:30},D0:o},E.rng(i));if(r.state.done&&r.state.done.type==='lost')t++}return t/400};
+ok(`tackling wins the ball more often than containing (${win({t:'tackle'},4)} v ${win({t:'contain',off:0},4)})`,win({t:'tackle'},4)>win({t:'contain',off:0},4));
+let off=E.resolve(S([P('A0','A',75,30),P('A1','A',96,34),P('D0','D',88,34),K]),{A0:{t:'pass',to:'A1'}},E.rng(1));ok('offside is given',off.state.done.type==='offside');
+let bad=0;for(const c of E.SCENARIOS)for(let i=0;i<150;i++){let z=E.build(c.k,i);const R=E.rng(i);while(!z.done){z=E.resolve(z,{...E.quickAttack(z,R),...E.quickDefend(z,R)},R).state;if(z.players.some(p=>!isFinite(p.x+p.y+p.vx)||p.x<0||p.x>105||p.y<0||p.y>68)||(!z.done&&!E.get(z,z.holder)))bad++}}ok('2,100 random rounds stay valid',bad===0);
+process.exit(n?1:0);

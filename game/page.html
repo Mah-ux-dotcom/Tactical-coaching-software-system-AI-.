@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Football tactical chess</title>
+<meta name="claude:search" content="A turn-based football tactics game played on a floodlit pitch. You take one position in a 1v1 or 2v2, give an order each beat, and the computer opponent answers. A coach then grades every decision and lets you replay it with a different choice. Similar to chess analysis or a football decision trainer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0c2b20;--deep:#071d15;--line:#2d5a47;--ink:#f3f8f1;--soft:#b9d0c3;--you:#ffd43b;--opp:#ff5a4f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Barlow Condensed',Impact,sans-serif;line-height:1.05;margin:0}
+h1{font-size:34px}h2{font-size:28px}h3{font-size:21px}p{margin:0}
+main{max-width:1160px;margin:auto;padding:16px;display:grid;gap:16px}
+header{display:grid;gap:12px}
+.set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.set label{font-size:14px;color:var(--soft)}
+select,button{font:600 16px Barlow,system-ui,sans-serif;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--deep);color:var(--ink);width:100%;padding:8px 10px}
+button{cursor:pointer}button:disabled{opacity:.45;cursor:default}button[aria-pressed=true]{background:var(--ink);color:var(--deep)}
+.go{background:var(--you);color:#1d1800;border-color:var(--you);font-size:18px}
+:focus-visible{outline:3px solid var(--you);outline-offset:2px}
+.play{display:grid;gap:14px}
+#pitch{width:100%;display:block;border-radius:10px;touch-action:manipulation;max-height:74vh;background:#2a8450}
+.side{display:grid;gap:12px;align-content:start}
+.bar{display:flex;justify-content:space-between;gap:10px;color:var(--soft);font-size:15px}
+.cue{background:var(--opp);color:#240300;border-radius:8px;padding:10px 12px;font-weight:600}
+.acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.acts button{padding:6px 4px;font-size:15px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.soft{color:var(--soft)}
+.beats{display:flex;flex-wrap:wrap;gap:8px}.beats button{width:auto;flex:1 1 90px;display:grid;line-height:1.2}.beats small{font-weight:500;font-size:13px}
+.opt{display:grid;gap:3px;margin-top:8px}.opt i{display:block;height:9px;border-radius:5px;background:var(--soft)}.opt.me i{background:var(--you)}
+.debrief{display:grid;gap:12px}.debrief dl{margin:0;display:grid;gap:10px}dt{font-weight:600;color:var(--you)}dd{margin:0}
+section.rec{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:12px}
+.cols{display:grid;gap:20px}.row{display:grid;grid-template-columns:minmax(0,11em) 1fr 5.5em;gap:8px;align-items:center;margin-top:6px;font-size:15px}.row i{height:10px;border-radius:5px;background:var(--you);display:block}
+textarea{width:100%;font-size:16px;background:var(--deep);color:var(--ink);border:1px solid var(--line);border-radius:8px}
+[hidden]{display:none!important}
+@media(max-width:679px){.stage{position:sticky;top:0;z-index:2;background:var(--bg);padding-block:6px}#pitch{max-height:42vh}#end{scroll-margin-top:calc(42vh + 20px)}h1{font-size:28px}h2{font-size:24px}#brief{font-size:15px;line-height:1.4}.set label:first-child{grid-column:1/-1}.set{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:680px){.play{grid-template-columns:minmax(0,1.35fr) minmax(260px,1fr);align-items:start}.cols{grid-template-columns:1fr 1fr}header{grid-template-columns:auto minmax(0,560px);justify-content:space-between;align-items:end}}
+</style></head><body><main>
+<header><h1>Football tactical chess</h1><div class="set">
+<label for="pos">Your position<select id="pos"></select></label>
+<label for="fmt">Players<select id="fmt"><option value="any">1v1 or 2v2</option><option value="1">1v1</option><option value="2">2v2</option></select></label>
+<label for="lvl">Opponent<select id="lvl"><option value="1">Beginner</option><option value="2" selected>Strong</option><option value="3">Reads your habits</option></select></label></div></header>
+<div class="play"><div class="stage"><svg id="pitch" role="img" aria-label="Pitch"></svg></div>
+<div class="side"><div id="live">
+<div style="display:grid;gap:12px"><div><h2 id="ttl"></h2><p id="brief" class="soft" style="margin-top:6px"></p></div>
+<div class="bar"><span id="goal"></span><span id="beat"></span></div>
+<p id="cue" class="cue" role="status" hidden></p><p id="say" role="status"></p><div id="acts"></div>
+<button class="go" id="commit">Play it</button>
+<div class="two"><button id="hint">Show a hint</button><button id="space" aria-pressed="false">Show space</button></div>
+<button id="skip">Different situation</button><p class="soft" style="margin-top:6px;font-size:15px">Yellow is you, red is the opponent. The attack always goes up the screen.</p></div></div>
+<div id="end" class="debrief" hidden></div></div></div>
+<section class="rec"><h2>Your record</h2><div class="cols"><div id="skills"></div><div id="habits"></div></div><button id="wipe" style="max-width:260px">Erase my record</button></section>
+</main>
+<script>/*ENGINE*/</script>
+<script>/*UI*/</script></body></html>

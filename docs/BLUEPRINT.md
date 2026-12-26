@@ -630,6 +630,16 @@ This narrows Phases 0 to 2 and takes priority over the wider roadmap:
 
 **Measure of success:** better decisions on scenarios not seen before, not higher scores on repeated ones.
 
+## Phase 1 status: first playable version
+
+Built in `game/`: 14 situations (8 one-against-one, 6 two-against-two), playable from both sides, across 10 outfield positions.
+
+- **Works:** Read and React turns, opponent with three levels, cues and disguises, graded decisions, playable alternatives, replay, playing the other side, skill record and habit tracking.
+- **Phase 1 exit test not yet met:** no coach has reviewed the verdicts, and the movement and tackling numbers are hand-set, not tuned to tracking data.
+- **Not included yet:** goalkeeper as a playable position, formations (they need larger teams), "explain your move", and language-model coaching. Explanations are templates that read facts from the engine.
+
+Build with `python3 tools/build_game.py`. Test with `node test/principles.js`, `test/run.sh` and `node test/browser.js`.
+
 ## Research references
 
 - Expected threat: [socceraction documentation](https://socceraction.readthedocs.io/en/latest/documentation/valuing_actions/xT.html); [comparison with VAEP, KU Leuven](https://dtai.cs.kuleuven.be/sports/blog/valuing-on-the-ball-actions-in-soccer-a-critical-comparison-of-xt-and-vaep)
