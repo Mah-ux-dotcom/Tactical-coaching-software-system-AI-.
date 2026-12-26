@@ -47,3 +47,11 @@ Pressure goes with lower success in every position, most of all for goalkeepers 
 
 ## Scenario draw
 The 20 baseline scenarios were drawn at random with a balance across phases and roles. Together they use all 38 formations. The situations and answers were then written by AI and are **not coach-reviewed**. They were not extracted from matches.
+
+## Tracking data for the engine
+**IDSSE dataset** (Bassek et al., *Scientific Data*, 2025; data owner DFL): 7 complete German first- and second-division matches with every player and the ball recorded 25 times per second, plus events. About 2.6 GB.
+
+- Licence confirmed at the original Figshare record: **CC BY**. Commercial use and adaptation are allowed with credit.
+- This makes it the right source for tuning and testing the core engine. StatsBomb data stays separate, for private study only.
+- Seven matches can check movement speeds and pass timing. They can't represent all formations or playing styles.
+- Checked but not yet downloaded or analysed.
