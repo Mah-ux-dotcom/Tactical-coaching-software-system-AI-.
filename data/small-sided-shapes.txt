@@ -1,0 +1,8 @@
+# format | shapes (outfield only unless stated) | teaches
+1v1 | attacker facing defender; back to goal; recovery run | Separation, delay, timing
+2v2 | side by side; staggered | Support angle, press and cover
+3v2 / 2v1 | flat; diagonal | Using and surviving an extra player
+4v4 without goalkeepers | 1-2-1; 2-2; 1-1-2; 2-1-1 | Width, depth, rotation
+4v4 including goalkeeper | 1-1-1; 2-1; 1-2 | Transitions, covering space
+6v6 including goalkeeper | 2-1-2; 2-2-1; 1-3-1; 1-2-2; 2-3; 3-2; 3-1-1 | Units, switches, compactness
+custom | any numbers, any positions | Anything recreated from a real match

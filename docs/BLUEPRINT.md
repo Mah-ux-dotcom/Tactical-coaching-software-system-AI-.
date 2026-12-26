@@ -365,7 +365,7 @@ Online play uses the same rules, with the server deciding every outcome. Asynchr
 
 | Source | Useful for | Finding |
 |---|---|---|
-| [StatsBomb open data](https://github.com/statsbomb/open-data) | Events; player positions around events in some tournaments | Described as free for non-commercial use. **[verify]** licence and coverage |
+| [StatsBomb open data](https://github.com/statsbomb/open-data) | Events; player positions around events in some tournaments | 4,235 matches, 426 with positions around the ball. Licence read: no redistribution, and no commercial use of the data or analysis derived from it |
 | [IDSSE / DFL](https://huggingface.co/datasets/pysport/idsse-data) | Synchronised tracking and events | 7 German matches, CC-BY 4.0: the clearest licence found |
 | [SkillCorner open data](https://github.com/SkillCorner/opendata) | Broadcast-derived tracking | About 10 A-League matches; needs smoothing. **[verify]** licence |
 | [Metrica sample data](https://github.com/metrica-sports/sample-data) | Tracking prototypes | A few sample games. **[verify]** licence |
@@ -620,12 +620,13 @@ I would include 1, 3 and 9 in the first release. The last one is also our best s
 
 This narrows Phases 0 to 2 and takes priority over the wider roadmap:
 
-1. Scenarios for the owner's position, in 1v1 and 2v2.
-2. An AI opponent that adapts to the owner's habits.
-3. Coaching after every scenario, with playable alternatives.
-4. "Explain your move" before committing, and "play both sides" afterwards.
-5. A private record of recurring mistakes that chooses the next scenarios.
-6. A way to recreate situations from the owner's own matches.
+1. Scenarios for **every position**, not only the owner's (both wings, false nine and number 8). Playable engine work still starts with 1v1 and 2v2.
+2. **Every catalogued formation** in `data/formations.txt`, plus a custom builder for anything missing. Positions, formations and phases are drawn at random; each role must exist in its formation.
+3. An AI opponent that adapts to the owner's habits.
+4. Coaching after every scenario, with playable alternatives.
+5. "Explain your move" before committing, and "play both sides" afterwards.
+6. A private record of recurring mistakes that chooses the next scenarios.
+7. A way to recreate situations from the owner's own matches.
 
 **Measure of success:** better decisions on scenarios not seen before, not higher scores on repeated ones.
 

@@ -1,0 +1,4 @@
+__pycache__/
+# Third-party match data must never be committed (licence forbids redistribution)
+statsbomb/
+open-data/

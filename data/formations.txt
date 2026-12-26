@@ -1,0 +1,40 @@
+# shape | era | outfield roles | main strength | main weakness | usual way to attack it
+# Roles: CB SW(sweeper) FB WB DM CM WM AM W IF(inside forward) F9 ST. Goalkeeper is always added.
+4-4-2 | modern | CB FB CM WM ST | Two clear banks; simple cover; two forwards | Outnumbered by a midfield three | Extra midfielder between the banks
+4-4-1-1 | modern | CB FB CM WM AM ST | Keeps the banks and links to the striker | Striker isolated if the second forward drops | Overload wide, pin the wide midfielders
+4-2-3-1 | modern | CB FB DM AM W ST | Double pivot protects; four attackers | Gaps beside the 10 when he doesn't defend | Play around the pivot into the half-spaces
+4-3-3 | modern | CB FB DM CM W ST | Natural triangles and width; strong press | Space beside a lone holding midfielder | Switch quickly behind the wingers
+4-3-3 false nine | modern | CB FB DM CM W F9 | Extra midfielder; pulls centre-backs out | Nobody in the box if wingers don't run in | Hold the line, pass him on to a midfielder
+4-1-4-1 | modern | CB FB DM CM WM ST | Compact, with a screen between the lines | Slow to support the striker | Overload the lone holding midfielder
+4-5-1 | modern | CB FB DM CM WM ST | Crowded midfield; hard to play through | Little threat after winning the ball | Patient switches; keep good rest defence
+4-1-2-1-2 | modern | CB FB DM CM AM ST | Central numbers and two forwards | Little natural width | Move the ball wide quickly, 2v1 on fullbacks
+4-3-1-2 | modern | CB FB DM CM AM ST | Central combinations; strong counter | Fullbacks exposed on the flanks | Switch play before the midfield three shuffles
+4-3-2-1 | modern | CB FB DM CM AM ST | Two creators inside; compact centre | Narrow; depends on fullbacks for width | Pin the fullbacks and attack outside
+4-2-2-2 | modern | CB FB DM AM ST | Narrow attackers press and counter together | Wide areas when the press is beaten | Escape the press with a wide switch
+4-2-1-3 | modern | CB FB DM AM W ST | Front three stay high; stable pivot | Large gap between front and midfield | Play into the space beside the pivot
+4-1-3-2 | modern | CB FB DM AM WM ST | Many players near the ball high up | Lone holder exposed in transition | Win it and play past the first line
+4-2-4 | historical | CB FB CM W ST | Four attackers pin the back line | Two midfielders cover too much ground | Central overload, control the tempo
+4-2-4-0 | modern | CB FB DM AM W | No fixed marking reference | Little depth | Compact lines, refuse to be drawn out
+4-6-0 | modern | CB FB DM CM AM W F9 | Midfield control and rotation | Few runs behind | Stay compact, force play backward
+4-3-2-1 wide | modern | CB FB DM CM W ST | Wide forwards tuck in or stretch | Relies on their recovery running | Attack behind the wide forwards
+3-5-2 | modern | CB WB DM CM ST | Three centre-backs and three midfielders | Only one natural wide player per side | Overload the wing-back 2v1
+3-5-1-1 | modern | CB WB DM CM AM ST | Central density with a link player | Limited numbers high up | Pin wing-backs deep
+3-4-3 | modern | CB WB CM W ST | Width and a front three press well | Only two central midfielders | Three-player midfield overload
+3-4-3 diamond | historical | CB DM WM AM W ST | Triangles all over; central overload | Huge space beside the back three | Direct attacks into wide channels
+3-4-2-1 | modern | CB WB CM AM ST | Two attackers in the half-spaces | Space outside the double pivot | Attack behind the wing-backs
+3-4-1-2 | modern | CB WB CM AM ST | Two forwards plus a ten | Weak protection of wide midfield | Overload wide, then cut back
+3-1-4-2 | modern | CB DM CM WB ST | Many midfield runners | Lone holder has a lot to cover | Counter either side of the holder
+3-2-4-1 | modern | CB DM AM W ST | Box midfield; five attacking lanes | Wide space behind on turnovers | Fast diagonal counters
+3-2-5 | modern | CB DM IF W ST | Fills all five attacking lanes | Only five behind the ball | Break the counter-press, run the channels
+3-3-1-3 | historical | CB DM WM AM W ST | Aggressive press with constant width | Man-to-man duels leave no spare cover | Win one duel and run at the space
+3-3-4 | historical | CB DM CM W ST | Extreme attacking presence | Very exposed in transition | Counter early through midfield
+5-3-2 | modern | CB WB DM CM ST | Deep central protection, two outlets | Midfield three must cover full width | Switch until the far midfielder is late
+5-4-1 | modern | CB WB CM WM ST | Covers width and depth | Little counter-attacking presence | Circulate, overload, recover second balls
+5-2-3 | modern | CB WB CM W ST | Five defenders, three ready to counter | Two central midfielders outnumbered | Play through midfield before wingers recover
+5-2-2-1 | modern | CB WB CM AM ST | Back five with two link players | Wide midfield space | Fix the wing-back, use the free wide player
+2-3-5 (Pyramid) | historical | CB CM W IF ST | Five forwards across the pitch | Two defenders in transition | Long passes to wide forwards
+3-2-2-3 (WM) | historical | CB DM IF W ST | Clear pairings; square midfield | Man-marking can be dragged apart | Withdraw the centre-forward
+2-3-2-3 (Metodo) | historical | CB CM IF W ST | Central halfback protects and builds | Two centre-backs face wide runs | Attack outside the backs
+3-2-3-2 (deep forward) | historical | CB DM AM W ST | Withdrawn forward confuses markers | Loose defensive balance | Zonal cover, quick counters
+1-3-3-3 (libero) | historical | SW CB DM CM W ST | Spare man covers behind markers | Extra defender means fewer ahead | Press the libero; occupy the markers
+1-4-3-2 (catenaccio type) | historical | SW CB FB CM ST | Marking plus a free cover defender | Concedes territory | Drag markers away, attack from deep
