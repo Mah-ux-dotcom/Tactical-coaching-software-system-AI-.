@@ -1,6 +1,6 @@
 # Football Tactical Intelligence Platform: Project Blueprint
 
-Status: draft for review. No code has been written.
+Status: draft for review. No code has been written. The first release is a personal tool; see "Decisions made" near the end, which takes priority where it differs from earlier sections.
 Sources were checked in December 2026 through web search summaries, not by reading every licence. Anything marked **[verify]** must be confirmed at the source before we rely on it.
 
 ## Summary
@@ -600,15 +600,34 @@ I would include 1, 3 and 9 in the first release. The last one is also our best s
 
 ---
 
-## Decisions needed before Phase 0
+## Decisions made
 
-| Decision | Recommendation | Why it matters |
+| Decision | Answer | Effect |
 |---|---|---|
-| Commercial or non-commercial? | Assume commercial | Decides which datasets are allowed |
-| First audience? | Players and students, with coaches as reviewers | Shapes the first release |
-| First device? | Web, usable on phone and computer | One product, easiest to share |
-| Default turn mode? | Read and React | Matches your brief and teaches best |
-| Football reviewers? | At least two qualified coaches | Phase 1 can't be validated without them |
+| Commercial? | Not now, possibly later | Non-commercial data may be used for private study once its licence is checked. It stays out of the core engine and its tuning, so a later commercial version isn't blocked |
+| First audience | One user: the owner, an academy player | The AI is opponent and teacher. Accounts, sharing, community, player-versus-player and squad tools are postponed |
+| Main purpose | Continuous improvement of tactical ability | Skill tracking and the coach matter more than breadth of features |
+| Turn mode | Read and React (recommended default, not yet tested) | Simultaneous mode comes later |
+| Reviewers | Coaches can be found; the owner also tests | See below |
+
+### Who checks what
+
+- **Owner:** whether situations feel real, options are missing, explanations are clear, and the opponent behaves like a real player.
+- **Coaches:** whether the verdicts are correct. A learner can't reliably certify their own teacher, because a shared misconception would go unnoticed.
+- **Method:** the owner and coaches answer the first 20 scenarios separately, before seeing the engine's answers. Disagreements are then discussed.
+
+### Personal first release
+
+This narrows Phases 0 to 2 and takes priority over the wider roadmap:
+
+1. Scenarios for the owner's position, in 1v1 and 2v2.
+2. An AI opponent that adapts to the owner's habits.
+3. Coaching after every scenario, with playable alternatives.
+4. "Explain your move" before committing, and "play both sides" afterwards.
+5. A private record of recurring mistakes that chooses the next scenarios.
+6. A way to recreate situations from the owner's own matches.
+
+**Measure of success:** better decisions on scenarios not seen before, not higher scores on repeated ones.
 
 ## Research references
 
