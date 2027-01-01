@@ -666,10 +666,12 @@ Everything runs in one page, `game/index.html`.
 - Running, tackling and passing numbers are hand-set. Tracking data could calibrate them.
 - Situations come from 27 templates, varied by system, zone, pressure and match state. They are not written by hand.
 - History facts were read from search summaries of the linked articles, not the full texts. Thirteen formations have no checked example yet.
+- On fresh simulations, the recommended answer still graded Best or Strong in 480 of 560 checks (86%).
+- Of 703 formation pairs, 17 showed a clear advantage, and about 6 or 7 would be expected by chance. In this engine, formation alone rarely decides a match.
 - Real footage is linked as a search, not embedded.
 - Set pieces, substitutions, fatigue and individual player ratings are not simulated.
 
-**Build:** `node tools/build_library.js` (slow, uses every core), `node tools/build_matchups.js`, then `python3 tools/build_game.py`. The library must be rebuilt after any change to `team.js` or `scenarios.js`.
+**Build:** `node tools/build_library.js` (slow, uses every core; run again with `520 520 topup` to fill short positions), `node tools/build_matchups.js`, then `python3 tools/build_game.py`. The library must be rebuilt after any change to `team.js` or `scenarios.js`.
 
 **Test:** `node test/team.js`, `node test/calibrate.js`, `node test/match.js`, `node test/library.js`, `node test/app.js phone`, `node test/app.js wide`, plus the duel tests above.
 
