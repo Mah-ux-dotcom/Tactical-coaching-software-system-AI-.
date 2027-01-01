@@ -75,10 +75,14 @@ function arrange(s, t, u, v, R, j) {
   s.b = { x: U(t, u), y: V(t, v) }; s.h = null;
   for (const k of [0, 1]) for (const p of s.p) { const q = place(p.t, home(s, p, s.b, p.t === t)); p.x = q.x; p.y = q.y; p.vx = p.vy = 0; p.stun = 0; }
   if (R) for (const p of s.p) if (p.r !== 'GK') { p.x = clamp(p.x + (R() - .5) * 2 * (j || 1.5), 1, 104); p.y = clamp(p.y + (R() - .5) * 2 * (j || 1.5), 1, 67); }
+  return apart(s);
+}
+function apart(s, fix) { // real teams: two teammates never start on the same spot
+  for (let n = 0; n < 3; n++) for (const t of ['A', 'B']) { const L = team(s, t).filter(p => p.r !== 'GK'); if (!L.some(p => p.n)) continue; L.forEach((p, i) => L.slice(0, i).forEach(q => { const d = D(p, q), need = 5.5; if (d >= need) return; const k = p.y >= q.y ? 1 : -1, m = need - d; if (p === fix) q.y = clamp(q.y - k * m, 1, 67); else if (q === fix) p.y = clamp(p.y + k * m, 1, 67); else { p.y = clamp(p.y + k * m / 2, 1, 67); q.y = clamp(q.y - k * m / 2, 1, 67); } })); }
   return s;
 }
 const give = (s, p) => { s.h = p.id; s.b = { x: p.x, y: p.y }; return s; };
-function restart(s, t, kind) { arrange(s, t, kind === 'kick' ? 51 : 9, 34); const L = team(s, t), g = kind === 'kick' ? L.slice().sort((a, b) => D(a, s.b) - D(b, s.b))[0] : L.find(p => p.r === 'GK'); if (kind === 'kick') { g.x = 52.5; g.y = 34; for (const p of s.p) if (p !== g) { p.x = p.t === 'A' ? Math.min(p.x, 51.5) : Math.max(p.x, 53.5); if (p.t !== t && hyp(p.x - 52.5, p.y - 34) < 9.5) p.x = p.t === 'A' ? 43 : 62; } } s.since = 5; return give(s, g); }
+function restart(s, t, kind) { arrange(s, t, kind === 'kick' ? 51 : 9, 34); const L = team(s, t), g = kind === 'kick' ? L.slice().sort((a, b) => D(a, s.b) - D(b, s.b))[0] : L.find(p => p.r === 'GK'); if (kind === 'kick') { g.x = 52.5; g.y = 34; for (const p of s.p) if (p !== g) { p.x = p.t === 'A' ? Math.min(p.x, 51.5) : Math.max(p.x, 53.5); if (p.t !== t && hyp(p.x - 52.5, p.y - 34) < 9.5) p.x = p.t === 'A' ? 43 : 62; } apart(s, g); } s.since = 5; return give(s, g); }
 
 /* ---------- Habits: what this player likes to do, added to what the situation is worth ---------- */
 function passLike(h, m, k, L, loft, ahead, pr, hu, v, tu, tv) {

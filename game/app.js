@@ -7,10 +7,22 @@ const side = p => p.y > 48 ? 'left ' : p.y < 20 ? 'right ' : '', who = p => p.n 
 let tab = 'match', B = { s: null }, token = 0, busy = false, wholePitch = false, ctx = '', M = null, Q = null, X = null, Y = null, Z = null, timer = 0;
 
 /* ---------- Pitch ---------- */
-function man(x, y, t, label, mark, gk) {
+function man(x, y, t, label, mark, gk, at) {
   const c = t === 'A' ? 'var(--you)' : 'var(--opp)', d = t === 'A' ? '#8a6a00' : '#8f1610', k = gk;
-  return `<g transform="translate(${x.toFixed(2)} ${y.toFixed(2)})"><ellipse cx=".4" cy=".6" rx="1.9" ry="1.15" fill="#0b3b22" opacity=".5"/>${mark ? `<circle r="2.7" fill="none" stroke="#fff" stroke-width="${mark > 1 ? .5 : .28}" ${mark > 1 ? '' : 'stroke-dasharray="1 .6"'}/>` : ''}<g transform="rotate(${t === 'A' ? 0 : 180})"><path d="M-1.8.1C-1.7-.9-.9-1 0-1S1.7-.9 1.8.1 1.1 1 0 1-1.9 1.1-1.8.1Z" fill="${k ? '#9aa7ff' : c}" stroke="#10130f" stroke-width=".18"/><path d="M0 1C1.1 1 1.9 1.1 1.8.1L.7.3Z" fill="${k ? '#5863c4' : d}"/><circle r=".78" cy="-.1" fill="#4a2c1a" stroke="#10130f" stroke-width=".14"/></g><text y="4.1" font-size="${label.length > 3 ? 2.6 : 2.7}" font-weight="700" text-anchor="middle" fill="#fff" stroke="#0b3b22" stroke-width=".6" paint-order="stroke" font-family="Barlow">${label}</text></g>`;
+  return `<g transform="translate(${x.toFixed(2)} ${y.toFixed(2)})"><ellipse cx=".4" cy=".6" rx="1.9" ry="1.15" fill="#0b3b22" opacity=".5"/>${mark ? `<circle r="2.7" fill="none" stroke="#fff" stroke-width="${mark > 1 ? .5 : .28}" ${mark > 1 ? '' : 'stroke-dasharray="1 .6"'}/>` : ''}<g transform="rotate(${t === 'A' ? 0 : 180})"><path d="M-1.8.1C-1.7-.9-.9-1 0-1S1.7-.9 1.8.1 1.1 1 0 1-1.9 1.1-1.8.1Z" fill="${k ? '#9aa7ff' : c}" stroke="#10130f" stroke-width=".18"/><path d="M0 1C1.1 1 1.9 1.1 1.8.1L.7.3Z" fill="${k ? '#5863c4' : d}"/><circle r=".78" cy="-.1" fill="#4a2c1a" stroke="#10130f" stroke-width=".14"/></g><text ${at || 'y="4.1" text-anchor="middle"'} font-size="${label.length > 3 ? 2.6 : 2.7}" font-weight="700" fill="#fff" stroke="#0b3b22" stroke-width=".6" paint-order="stroke" font-family="Barlow">${label}</text></g>`;
 }
+// Puts each name below, above or beside its player, wherever it covers the least. The ball carrier and you choose first.
+function nameSpots(s, pos, marks, text) {
+  const P = s.p.map((p, i) => [sx(pos[i][1]), sy(pos[i][0])]), taken = P.map(([x, y], i) => [x - 1.8, y - 1, x + 1.8, y + 1, .6, i]).concat((marks || []).filter(Boolean).map(m => [sx(m[1]) - 2.2, sy(m[0]) - 2.2, sx(m[1]) + 2.2, sy(m[0]) + 2.2, 1, -1])), out = [];
+  const first = i => s.p[i].id === B.me || s.p[i].id === s.h ? 0 : 1, order = P.map((_, i) => i).sort((a, b) => first(a) - first(b) || a - b);
+  for (const i of order) {
+    const [x, y] = P[i], w = text(s.p[i]).length * 1.25, spots = [[x - w / 2, y + 2, 'y="4.1" text-anchor="middle"'], [x - w / 2, y - 4, 'y="-1.9" text-anchor="middle"'], [x + 2.3, y - 1, 'x="2.3" y=".9" text-anchor="start"'], [x - 2.3 - w, y - 1, 'x="-2.3" y=".9" text-anchor="end"'], [x - w / 2, y + 4.2, 'y="6.4" text-anchor="middle"']];
+    let best = null, low = 1e9; spots.forEach(([a, b, at], n) => { let c = n * .25 + (a < 0 || a + w > 68 ? 6 : 0); for (const [l, t, r, d, k, j] of taken) if (j !== i) c += k * Math.max(0, Math.min(r, a + w) - Math.max(l, a)) * Math.max(0, Math.min(d, b + 2.4) - Math.max(t, b)); if (c < low) { low = c; best = [a, b, at]; } });
+    out[i] = best[2]; taken.push([best[0], best[1], best[0] + w, best[1] + 2.4, 1, -2]);
+  }
+  return out;
+}
+let spots = [];
 function arrow(a, b, c, dash) { const d = Math.hypot(b[0] - a[0], b[1] - a[1]); if (d < 1) return ''; const ux = (b[0] - a[0]) / d, uy = (b[1] - a[1]) / d, e = [b[0] - ux * 1.2, b[1] - uy * 1.2]; return `<g stroke="${c}" fill="${c}"><path d="M${a[0] + ux * 2} ${a[1] + uy * 2}L${e}" fill="none" stroke-width=".48" ${dash ? 'stroke-dasharray="1.2 .8"' : ''}/><path stroke="none" d="M${b}L${e[0] - uy * .9} ${e[1] + ux * .9}L${e[0] + uy * .9} ${e[1] - ux * .9}Z"/></g>`; }
 function orderArrow(s, id, o, c, dash) {
   const p = T.by(s, id); if (!p || !o) return ''; const P = [sx(p.y), sy(p.x)]; if (o.t === 'shoot') return arrow(P, [34, p.t === 'A' ? 0 : 105], '#fff', dash); if (o.t === 'pass') return arrow(P, [sx(o.y), sy(o.x)], '#fff', true); if (o.t === 'hold') return `<circle cx="${P[0]}" cy="${P[1]}" r="3.1" fill="none" stroke="${c}" stroke-width=".4"/>`;
@@ -24,7 +36,8 @@ function draw(o) {
   const end = k => `<g transform="${k ? 'translate(0 105) scale(1 -1)' : ''}" ${W}><rect x="13.84" width="40.32" height="16.5"/><rect x="24.84" width="18.32" height="5.5"/><path d="M26.7 16.5A9.15 9.15 0 0 0 41.3 16.5M30.34 0V-1.8H37.66V0"/></g>`; t += `<g ${W}><rect width="68" height="105"/><path d="M0 52.5H68"/><circle cx="34" cy="52.5" r="9.15"/></g>${end(0)}${end(1)}`;
   if (B.grid && !f) for (const g of T.numbers(s)) { const d = g.A - g.B, y = [20, 48, 68][g.j], h = [20, 28, 20][g.j]; t += `<rect x="${sx(y)}" y="${sy((g.i + 1) * 35)}" width="${h}" height="35" fill="${d > 0 ? '#ffd43b' : d < 0 ? '#ff5a4f' : '#fff'}" opacity="${d ? .1 + .07 * Math.min(4, Math.abs(d)) : .03}"/><text x="${sx(y) + h / 2}" y="${sy((g.i + 1) * 35) + 4}" font-size="3" text-anchor="middle" fill="#fff" font-weight="700" font-family="Barlow">${g.A} v ${g.B}</text>`; }
   if (!f) { for (const [id, q] of Object.entries(B.them || {})) t += orderArrow(s, id, q, 'var(--opp)', true); for (const [id, q] of Object.entries(B.orders || {})) t += orderArrow(s, id, q, 'var(--you)'); if (B.ghost) t += orderArrow(s, B.ghost[0], B.ghost[1], '#fff', true); }
-  s.p.forEach((p, i) => t += man(sx(pos[i][1]), sy(pos[i][0]), p.t, B.names ? p.id : p.n || p.r, p.id === B.me ? 2 : p.id === B.sel ? 1 : 0, p.r === 'GK'));
+  const text = p => B.names ? p.id : p.n || p.r; if (!f || spots.length !== s.p.length) spots = nameSpots(s, pos, B.marks, text);
+  s.p.forEach((p, i) => t += man(sx(pos[i][1]), sy(pos[i][0]), p.t, text(p), p.id === B.me ? 2 : p.id === B.sel ? 1 : 0, p.r === 'GK', spots[i]));
   t += `<g transform="translate(${(sx(ball[1]) + 1).toFixed(2)} ${(sy(ball[0]) - 1.3).toFixed(2)})"><circle r=".85" fill="#fff" stroke="#111" stroke-width=".2"/><path d="M0-.35L.34-.06.2.32H-.2L-.34-.06Z" fill="#111"/></g>`;
   if (!f && B.marks) B.marks.forEach((m, i) => { if (!m) return; const x = T.clamp(sx(m[1]), 2, 66), y = T.clamp(sy(m[0]), v[1] + 2.5, v[1] + v[3] - 2.5); t += `<g data-m="${i}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="4" fill="transparent"/><circle cx="${x}" cy="${y}" r="2.1" fill="${i === B.on ? '#fff' : '#071d15'}" stroke="#fff" stroke-width=".3"/><text x="${x}" y="${y + 1}" font-size="2.9" font-weight="700" text-anchor="middle" fill="${i === B.on ? '#071d15' : '#fff'}" font-family="Barlow">${i + 1}</text></g>`; });
   $('bd').setAttribute('viewBox', v.join(' ')); $('bd').innerHTML = t;

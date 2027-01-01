@@ -669,11 +669,35 @@ Everything runs in one page, `game/index.html`.
 - On fresh simulations, the recommended answer still graded Best or Strong in 480 of 560 checks (86%).
 - Of 703 formation pairs, 17 showed a clear advantage, and about 6 or 7 would be expected by chance. In this engine, formation alone rarely decides a match.
 - Real footage is linked as a search, not embedded.
-- Set pieces, substitutions, fatigue and individual player ratings are not simulated.
+- Set pieces, substitutions and fatigue are not simulated.
 
 **Build:** `node tools/build_library.js` (slow, uses every core; run again with `520 520 topup` to fill short positions), `node tools/build_matchups.js`, then `python3 tools/build_game.py`. The library must be rebuilt after any change to `team.js` or `scenarios.js`.
 
-**Test:** `node test/team.js`, `node test/calibrate.js`, `node test/match.js`, `node test/library.js`, `node test/app.js phone`, `node test/app.js wide`, plus the duel tests above.
+**Test:** `node test/team.js`, `node test/calibrate.js`, `node test/match.js`, `node test/library.js`, `node test/app.js phone`, `node test/app.js wide`, `node test/frozen.js`, `node test/legends.js data|habits|teams|situations`, `node test/legends-app.js phone|wide`, plus the duel tests above.
+
+## Phase 3 status: playing against football history
+
+368 real teams from 1926 to 2026 and 2,511 named players, all in `game/legends-data.js`.
+
+| Part | What it does | Files |
+|---|---|---|
+| Teams | Every European Cup and Champions League top four from 1955–56 to 2025–26, plus dominant clubs from earlier decades and other continents | `data/legends/`, `tools/legends/` |
+| Identity | Each team has a formation, a philosophy and its own patterns, such as an offside trap or a false nine | `data/legends/eras.txt`, `game/legends.js` |
+| Players | Habits and abilities change what a player prefers, how often it works, and who they look for | `game/team.js` |
+| Situations | 12 types with 40 each, so 480 for every named player, generated when opened. The same number always gives the same moment | `Legends.situation` |
+| Comparison | The same problem for two teams, and a team with and without one player | `game/legends-ui.js` |
+
+**How sure is the data**
+
+- Names: 3,863 of 4,048 positions are named. Players drafted by hand were kept only if their Wikipedia page lists the club in that season. The rest appear unnamed.
+- Before the Champions League had semi-finals every year, 1992 and 1993 use the two group runners-up.
+- Habits: 1,350 players have hand-written profiles, 448 come from the "Style of play" section of their page, 139 from other facts on the page, and 574 only from their position and team. The game shows which.
+- Team identities are our reading. 27 teams are marked as having thin evidence.
+- Line-ups outside finals show a typical eleven, not a specific match.
+
+**Measured** (`test/legends.js`): each tested habit changes decisions in the expected direction, and team styles differ. Barcelona 2011 play long against a press about 2% of the time and Wolves 1954 about 82%. These are results inside this engine, not statistics from real matches. In 240 random situations, all were built and 5 had no clear best answer.
+
+**Still open:** no coach has checked the identities, habits or grades.
 
 ## Research references
 
