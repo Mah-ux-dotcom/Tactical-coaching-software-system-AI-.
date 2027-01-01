@@ -1,0 +1,60 @@
+# Where the starters of a final really played, where the source page lists only rough positions. Order: as the formation is written in the game, from goalkeeper to attack, right to left.
+1963|Milan|1-3-3-3 (libero)|Ghezzi,Maldini,David,Trapattoni,Trebbi,Benítez,Sani,Rivera,Mora,Altafini,Pivatelli
+1964|Inter Milan|1-3-3-3 (libero)|Sarti,Picchi,Burgnich,Guarneri,Facchetti,Mazzola,Tagnin,Suárez,Jair,Milani,Corso
+1965|Inter Milan|1-3-3-3 (libero)|Sarti,Picchi,Burgnich,Guarneri,Facchetti,Mazzola,Bedin,Suárez,Jair,Peiró,Corso
+1967|Inter Milan|1-3-3-3 (libero)|Sarti,Picchi,Burgnich,Guarneri,Facchetti,Mazzola,Bedin,Bicicli,Domenghini,Cappellini,Corso
+1963|Benfica|4-2-4|Pereira,Cavém,Machado,Humberto,Cruz,Santana,Coluna,Augusto,Torres,Eusébio,Simões
+1968|Benfica|4-2-4|Henrique,Calisto,Humberto,Jacinto,Cruz,Graça,Coluna,Augusto,Torres,Eusébio,Simões
+1968|Manchester United|4-3-3|Stepney,Brennan,Foulkes,Sadler,Dunne,Stiles,Crerand,Charlton,Best,Aston,Kidd
+1969|Ajax|4-2-4|Bals,Suurbier,Hulshoff,Vasović,Duivenbode,Pronk,Groot,Swart,Danielsson,Cruyff,Keizer
+1969|Milan|1-3-3-3 (libero)|Cudicini,Malatrasi,Anquilletti,Rosato,Schnellinger,Lodetti,Trapattoni,Rivera,Hamrin,Sormani,Prati
+1971|Ajax|4-3-3|Stuy,Neeskens,Vasović,Hulshoff,Suurbier,Rijnders,Cruyff,Mühren,Swart,Keizer,Dijk
+1971|Panathinaikos|4-3-3|Ikonomopoulos,Tomaras,Kapsis,Sourpis,Vlachos,Kamaras,Eleftherakis,Domazos,Grammos,Filakouris,Antoniadis
+1972|Inter Milan|1-4-3-2 (catenaccio type)|Bordon,Burgnich,Bellugi,Giubertoni,Oriali,Facchetti,Bedin,Mazzola,Frustalupi,Jair,Boninsegna
+1973|Juventus|1-4-3-2 (catenaccio type)|Zoff,Salvadore,Longobucco,Morini,Furino,Marchetti,Causio,Capello,Bettega,Altafini,Anastasi
+1974|Atlético Madrid|4-4-2|Reina,Melo,Heredia,Bejarano,Capón,Ufarte,Rodríguez,Aragonés,Irureta,Gárate,Salcedo
+1974|Bayern Munich|1-3-3-3 (libero)|Maier,Beckenbauer,Hansen,Schwarzenbeck,Breitner,Roth,Zobel,Kapellmann,Torstensson,Müller,Hoeneß
+1975|Bayern Munich|1-3-3-3 (libero)|Maier,Beckenbauer,Andersson,Schwarzenbeck,Dürnberger,Roth,Zobel,Kapellmann,Torstensson,Müller,Hoeneß
+1975|Leeds United|4-3-3|Stewart,Reaney,Madeley,Hunter,Gray,Bremner,Yorath,Giles,Lorimer,Jordan,Clarke
+1976|Saint-Étienne|4-3-3|Ćurković,Janvion,Piazza,Lopez,Repellini,Larqué,Santini,Bathenay,Patrick Revelli,Sarramagna,Hervé Revelli
+1977|Borussia Mönchengladbach|1-3-3-3 (libero)|Kneib,Wittkamp,Vogts,Schäffer,Klinkhammer,Wimmer,Bonhof,Wohlers,Simonsen,Heynckes,Stielike
+1977|Liverpool|4-4-2|Clemence,Neal,Smith,Hughes,Jones,Case,McDermott,Callaghan,Kennedy,Keegan,Heighway
+1979|Malmö FF|4-4-2|Möller,Roland Andersson,Jönsson,Magnus Andersson,Erlandsson,Prytz,Tapper,Ljungberg,Kindvall,Hansson,Cervin
+1980|Nottingham Forest|4-4-2|Shilton,Anderson,Lloyd,Burns,Gray,O'Neill,McGovern,Bowyer,Robertson,Mills,Birtles
+1980|Hamburger SV|4-3-3|Kargus,Kaltz,Buljan,Nogly,Jakobs,Hieronymus,Memering,Magath,Reimann,Milewski,Keegan
+1982|Bayern Munich|1-3-3-3 (libero)|Müller,Augenthaler,Dremmler,Weiner,Horsmann,Kraus,Breitner,Dürnberger,Mathy,Hoeneß,Rummenigge
+1984|Roma|4-3-1-2|Tancredi,Nappi,Bonetti,Righetti,Nela,Cerezo,Bartolomei,Falcão,Conti,Pruzzo,Graziani
+1985|Liverpool|4-4-2|Grobbelaar,Neal,Lawrenson,Hansen,Beglin,Nicol,Wark,Whelan,Walsh,Dalglish,Rush
+1985|Juventus|1-4-3-2 (catenaccio type)|Tacconi,Scirea,Favero,Brio,Bonini,Cabrini,Briaschi,Tardelli,Platini,Rossi,Boniek
+1986|Steaua București|1-3-3-3 (libero)|Duckadam,Belodedici,Iovan,Bumbescu,Bărbulescu,Majearu,Bălan,Bölöni,Lăcătuș,Pițurcă,Balint
+1987|Porto|4-4-2|Młynarczyk,Pinto,Luís,Gavião,Inácio,Magalhães,Quim,André,Sousa,Madjer,Futre
+1988|PSV Eindhoven|4-4-2|Breukelen,Gerets,Nielsen,Koeman,Heintze,Aerle,Linskens,Lerby,Vanenburg,Kieft,Gillhaus
+1989|Steaua București|1-3-3-3 (libero)|Lung,Iovan,Petrescu,Bumbescu,Ungureanu,Stoica,Minea,Hagi,Lăcătuș,Pițurcă,Rotariu
+1990|Benfica|4-4-2|Silvino,Carlos,Gomes,Aldair,Samuel,Paneira,Thern,Hernâni,Pacheco,Magnusson,Valdo
+1991|Red Star Belgrade|1-3-3-3 (libero)|Stojanović,Belodedici,Šabanadžović,Najdoski,Marović,Prosinečki,Jugović,Mihajlović,Binić,Pančev,Savićević
+1992|Sampdoria|1-4-3-2 (catenaccio type)|Pagliuca,Lanna,Mannini,Vierchowod,Pari,Katanec,Lombardo,Cerezo,Bonetti,Vialli,Mancini
+1992|Barcelona|3-4-3 diamond|Zubizarreta,Ferrer,Koeman,Nando,Guardiola,Sacristán,Carlos,Bakero,Laudrup,Salinas,Stoichkov
+1993|Marseille|3-5-2|Barthez,Angloma,Boli,Desailly,Eydelie,Sauzée,Deschamps,Pele,Meco,Völler,Bokšić
+1994|Barcelona|3-4-3 diamond|Zubizarreta,Ferrer,Koeman,Barjuán,Guardiola,Amor,Nadal,Bakero,Stoichkov,Romário,Begiristain
+1996|Juventus|4-3-3|Peruzzi,Torricelli,Ferrara,Vierchowod,Pessotto,Sousa,Conte,Deschamps,Ravanelli,Del Piero,Vialli
+1997|Borussia Dortmund|5-3-2|Klos,Reuter,Kohler,Sammer,Kree,Heinrich,Lambert,Sousa,Möller,Riedle,Chapuisat
+1998|Juventus|4-3-1-2|Peruzzi,Torricelli,Iuliano,Montero,Pessotto,Di Livio,Deschamps,Davids,Zidane,Inzaghi,Del Piero
+1998|Real Madrid|4-3-1-2|Illgner,Panucci,Hierro,Sanchís,Carlos,Karembeu,Redondo,Seedorf,Raúl,Morientes,Mijatović
+2000|Real Madrid|3-5-2|Casillas,Karanka,Helguera,Campo,Salgado,McManaman,Redondo,Raúl,Carlos,Morientes,Anelka
+2002|Real Madrid|4-3-1-2|César,Salgado,Hierro,Helguera,Carlos,Figo,Makélélé,Solari,Zidane,Raúl,Morientes
+2003|Juventus|4-4-2|Buffon,Thuram,Ferrara,Tudor,Montero,Camoranesi,Tacchinardi,Davids,Zambrotta,Trezeguet,Del Piero
+2003|Milan|4-3-1-2|Dida,Costacurta,Nesta,Maldini,Kaladze,Gattuso,Pirlo,Seedorf,Costa,Shevchenko,Inzaghi
+2004|Monaco|4-3-3|Roma,Ibarra,Rodriguez,Givet,Evra,Bernardi,Cissé,Zikos,Giuly,Rothen,Morientes
+2005|Milan|4-3-1-2|Dida,Cafu,Stam,Nesta,Maldini,Gattuso,Pirlo,Seedorf,Kaká,Crespo,Shevchenko
+2006|Arsenal|4-5-1|Lehmann,Eboué,Touré,Campbell,Cole,Ljungberg,Fàbregas,Silva,Hleb,Pires,Henry
+2007|Milan|4-3-2-1|Dida,Oddo,Nesta,Maldini,Jankulovski,Gattuso,Pirlo,Ambrosini,Kaká,Seedorf,Inzaghi
+2008|Manchester United|4-4-2|van der Sar,Brown,Ferdinand,Vidić,Evra,Hargreaves,Scholes,Carrick,Ronaldo,Rooney,Tevez
+2009|Barcelona|4-3-3 false nine|Valdés,Puyol,Touré,Piqué,Sylvinho,Busquets,Xavi,Iniesta,Eto'o,Henry,Messi
+2011|Barcelona|4-3-3 false nine|Valdés,Alves,Mascherano,Piqué,Abidal,Busquets,Xavi,Iniesta,Pedro,Villa,Messi
+2014|Real Madrid|4-3-3|Casillas,Carvajal,Varane,Ramos,Coentrão,Khedira,Modrić,Di María,Bale,Ronaldo,Benzema
+2016|Real Madrid|4-3-3|Navas,Carvajal,Pepe,Ramos,Marcelo,Casemiro,Modrić,Kroos,Bale,Ronaldo,Benzema
+2017|Real Madrid|4-3-1-2|Navas,Carvajal,Varane,Ramos,Marcelo,Modrić,Casemiro,Kroos,Isco,Benzema,Ronaldo
+2017|Juventus|4-2-3-1|Buffon,Barzagli,Bonucci,Chiellini,Sandro,Khedira,Pjanić,Alves,Dybala,Mandžukić,Higuaín
+2021|Manchester City|4-3-3 false nine|Ederson,Walker,Stones,Dias,Zinchenko,Gündoğan,Silva,Foden,Mahrez,Sterling,Bruyne
+2024|Real Madrid|4-3-1-2|Courtois,Carvajal,Rüdiger,Nacho,Mendy,Valverde,Camavinga,Kroos,Bellingham,Rodrygo,Vinícius
+1960|Real Madrid|3-2-5|Domínguez,Marquitos,Santamaría,Pachín,Vidal,Zárraga,Canário,del Sol,Stéfano,Puskás,Gento

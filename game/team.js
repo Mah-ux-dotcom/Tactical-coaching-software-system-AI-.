@@ -12,6 +12,9 @@ const team = (s, t) => s.p.filter(p => p.t === t), by = (s, id) => s.p.find(p =>
 const clone = s => ({ ...s, p: s.p.map(p => ({ ...p })), out: null });
 const BACK = { SW: 1, CB: 1, FB: 1, WB: 1 }, WIDE = { FB: 1, WB: 1, WM: 1, W: 1 }, FRONT = { ST: 1, F9: 1, W: 1, IF: 1, AM: 1 };
 
+/* Named players carry q (skills, -0.5 to 0.5, 0 = typical for the position) and b (habits). Teams can carry tac.pt (team patterns).
+   Without them every formula below is unchanged. has = how strongly this player, in this team, likes something. */
+const nil = {}, Q = p => p.q || nil, k0 = x => x || 0, nm = p => p.n || Forms.ROLE[p.r].toLowerCase(), the = p => p.n ? p.n : 'the ' + Forms.ROLE[p.r].toLowerCase();
 /* Chance that having the ball here leads to a goal soon. */
 function threat(u, v) { const c = Math.exp(-(((v - 34) / 13) ** 2)); return .003 + .045 * sig((u - 46) / 6) + .07 * sig((u - 75) / 5) * (.75 + .25 * c) + .17 * sig((u - 92) / 3.5) * c; } // fitted to the goals that followed in 1,800 simulated phases
 function shotValue(s, t, p) {
@@ -19,7 +22,7 @@ function shotValue(s, t, p) {
   const ang = Math.abs(Math.atan2(37.66 - v, dx) - Math.atan2(30.34 - v, dx)); let g = sig(-1.55 + 2.2 * ang - .1 * d);
   const gx = t === 'A' ? 105 : 0, ux = (gx - p.x) / d, uy = (34 - p.y) / d;
   for (const q of s.p) if (q.t !== t) { const ax = q.x - p.x, ay = q.y - p.y, al = ax * ux + ay * uy, pe = Math.abs(ax * uy - ay * ux), dd = hyp(ax, ay); if (q.r === 'GK') { const off = al > -1 ? Math.abs(pe) : 9, out = Math.abs(q.x - gx); g *= dd < 4 ? .7 : 1 - clamp(out - 1, 0, 6) * .02; g = Math.min(.95, g * (1 + clamp(off - 1, 0, 6) * .14)); continue; } if (al > .3 && al < d) g *= 1 - .5 * Math.exp(-((pe / 1.1) ** 2)); if (dd < 1.8) g *= .8; }
-  return g;
+  if (p.q) g *= d < 19 ? 1 + .4 * k0(p.q.fin) : 1 + .7 * k0(p.q.long); const gk = s.p.find(q => q.t !== t && q.r === 'GK'); if (gk && gk.q) g *= 1 - .2 * k0(gk.q.read); return g;
 }
 /* Chance that a pass arrives, from each opponent's time to reach its path. */
 function passChance(opp, ax, ay, bx, by, loft) {
@@ -57,6 +60,14 @@ const place = (t, h) => ({ x: U(t, h.u), y: V(t, h.v) });
 function create(o) {
   const s = { p: [], b: { x: 52.5, y: 34 }, h: null, beat: 0, since: 9, tac: { A: { ...o.a.ph }, B: { ...o.b.ph } }, f: { A: o.a.f, B: o.b.f }, mem: { A: 0, B: 0 }, out: null }, R = rng(o.seed || 1);
   for (const t of ['A', 'B']) Forms.parse(s.f[t]).forEach((q, i) => i !== (t === 'A' ? o.a : o.b).drop && s.p.push({ id: t + i, t, r: q.r, d: q.d, w: q.w, x: 0, y: 0, vx: 0, vy: 0, sp: SPEED[q.r] + (R() - .5) * .4, stun: 0 }));
+  for (const t of ['A', 'B']) { const xi = (t === 'A' ? o.a : o.b).xi; if (xi) cast(s, t, xi); }
+  return s;
+}
+/* Give a team its real players. xi follows the order of the formation. Partners are players who often look for each other. */
+function cast(s, t, xi) {
+  const L = team(s, t); for (const p of L) { const x = xi[+p.id.slice(1)]; if (!x) continue; p.n = x.n; p.q = x.q; p.b = x.b || nil; p.sp *= 1 + .09 * k0(x.q.pace); }
+  for (const p of L) if (p.q) { const x = xi[+p.id.slice(1)]; p.pal = {}; for (const i of x.pal || []) p.pal[t + i] = 1; }
+  if (s.tac[t].pt && s.tac[t].pt.rotate) { const F = L.filter(p => FRONT[p.r]), m = L.filter(p => p.r === 'CM' || p.r === 'AM'); const swap = (a, b) => { if (a && b && a !== b && !a.rp && !b.rp) { a.rp = b.id; b.rp = a.id; } }; F.sort((a, b) => a.w - b.w); swap(F[0], F[1]); swap(F[F.length - 1], m.sort((a, b) => b.w - a.w)[0]); }
   return s;
 }
 /* Put both teams in the shape they would have with the ball at (u, v) of team t. */
@@ -69,9 +80,24 @@ function arrange(s, t, u, v, R, j) {
 const give = (s, p) => { s.h = p.id; s.b = { x: p.x, y: p.y }; return s; };
 function restart(s, t, kind) { arrange(s, t, kind === 'kick' ? 51 : 9, 34); const L = team(s, t), g = kind === 'kick' ? L.slice().sort((a, b) => D(a, s.b) - D(b, s.b))[0] : L.find(p => p.r === 'GK'); if (kind === 'kick') { g.x = 52.5; g.y = 34; for (const p of s.p) if (p !== g) { p.x = p.t === 'A' ? Math.min(p.x, 51.5) : Math.max(p.x, 53.5); if (p.t !== t && hyp(p.x - 52.5, p.y - 34) < 9.5) p.x = p.t === 'A' ? 43 : 62; } } s.since = 5; return give(s, g); }
 
+/* ---------- Habits: what this player likes to do, added to what the situation is worth ---------- */
+function passLike(h, m, k, L, loft, ahead, pr, hu, v, tu, tv) {
+  const a = h.b || nil, t = k.pt || nil, has = x => (a[x] ? 1 : 0) + (t[x] ? .5 : 0), wide = v < 16 || v > 52; let w = 0;
+  if (ahead) w += .006 * has('through') + .003 * has('vertical') + .003 * has('counter') + .002 * has('risk'); if (m.b && m.b.runs && ahead) w += .004;
+  if (loft && L > 26) w += .006 * has('longpass') + .006 * has('longball'); if (Math.abs(tv - v) > 28 && hu > 35) w += .008 * has('switch'); if (t.build && hu < 45 && L > 26) w -= .012;
+  if (L < 17) w += .004 * has('shortpass') + .004 * has('onetwo') + .002 * has('tempo') + .002 * has('thirdman'); 
+  if (wide && hu > 70 && tu > 84 && Math.abs(tv - 34) < 14) w += .010 * has('crosser') + .010 * has('cross') + (m.b && m.b.header ? .005 : 0);
+  if (t.wing && (tv < 14 || tv > 54)) w += .004; if (t.f9 && m.r === 'F9') w += .004; if (h.pal && h.pal[m.id]) w += .005; if (t.playmaker && m.b && m.b.vision) w += .004; if (a.risk && pr > 8) w += .003; if (a.calm && pr < 0) w += .001; return w;
+}
+function carryLike(h, k, a, v, v1, hu, press) {
+  const b = h.b || nil, t = k.pt || nil, fwd = Math.cos(a), wide = Math.abs(v - 34) > 13, inside = Math.abs(v1 - 34) < Math.abs(v - 34) - 2, outside = Math.abs(v1 - 34) > Math.abs(v - 34) + 2; let w = 0;
+  if (fwd > -.1) { if (b.dribbler) w += press < 5 ? .008 : .004; if (b.carry) w += press > 3 ? .008 : .003; if (b.stepout && press > 5) w += .007; if (t.dribble) w += .002; if (wide && inside) w += .012 * (b.cutin ? 1 : 0) + (t.cutin ? .003 : 0); if (wide && outside && hu > 45) w += b.outside ? .012 : 0; if (wide && !inside && b.pace && hu > 50) w += .003; }
+  if (b.pressres && press < 3) w += .004; if (b.poacher || b.shortpass && !b.carry && !b.dribbler) w -= .004; if (b.slow) w -= .002; return w;
+}
+
 /* ---------- On the ball ---------- */
 function options(s, lite) {
-  const h = by(s, s.h), t = h.t, k = s.tac[t], opp = team(s, other(t)), ol = offside(s, t), hu = U(t, h.x), out = [], [press] = nearest(opp, h.x, h.y), back = U(t, h.x);
+  const h = by(s, s.h), t = h.t, k = s.tac[t], opp = team(s, other(t)), ol = offside(s, t), hu = U(t, h.x), out = [], [press] = nearest(opp, h.x, h.y), back = U(t, h.x), dir = k.pt ? k.direct * .62 : k.direct; // real teams: fewer hopeful long passes
   const lose = (x, y) => threat(105 - U(t, x), V(t, y)) * (.9 - .5 * k.risk) + .006;
   for (const m of s.p) {
     if (m.t !== t || m === h) continue; const mu = U(t, m.x); if (mu > ol + .2 && mu > hu && mu > 52.5) continue;
@@ -81,28 +107,40 @@ function options(s, lite) {
       const x = clamp(x0, 1, 104), y = clamp(y0, 1, 67), L = hyp(x - h.x, y - h.y); let P = passChance(opp, h.x, h.y, x, y, 0) , loft = 0;
       if (L > 20) { const q = passChance(opp, h.x, h.y, x, y, 1); if (q > P) { P = q; loft = 1; } }
       if (press < 2) P *= .95; const [near] = nearest(opp, x, y); if (ahead) P *= clamp(near / 5, .35, 1) * (loft ? .88 : .92); else if (loft) P = Math.min(.98, P * 1.07); // calibrated against played-out beats (test/calibrate.js)
-      const g = threat(U(t, x), V(t, y)) * open(near), pr = (U(t, x) - hu); const ev = P * g - (1 - P) * lose((h.x + x) / 2, (h.y + y) / 2);
-      out.push({ t: 'pass', to: m.id, x, y, loft, ahead, P, near, ev, w: ev + .0016 * pr * (k.direct - .3) + (L < 20 ? .009 * (P - .6) * (1 - k.direct) : 0) + (m.r === 'GK' ? -.004 : 0) });
+      const g = threat(U(t, x), V(t, y)) * open(near), pr = (U(t, x) - hu); if (h.q || m.q) { const q = h.q || nil, sk = ahead ? k0(q.thr) : loft ? k0(q.lng) : k0(q.pas); P = 1 - (1 - P) * (1 - .55 * sk) * (1 - .25 * k0(Q(m).tec)) * (ahead ? 1 - .35 * k0(Q(m).pace) : 1); P = clamp(P, .02, .985); } const ev = P * g - (1 - P) * lose((h.x + x) / 2, (h.y + y) / 2), like = h.b || k.pt ? passLike(h, m, k, L, loft, ahead, pr, hu, V(t, h.y), U(t, x), V(t, y)) : 0;
+      out.push({ t: 'pass', to: m.id, x, y, loft, ahead, P, near, ev, w: ev + .0016 * pr * (dir - .3) + (L < 20 ? .009 * (P - .6) * (1 - dir) : 0) + (m.r === 'GK' ? -.004 : 0) + like });
     }
   }
-  const sh = shotValue(s, t, h); if (back > 72) out.push({ t: 'shoot', P: sh, ev: sh, w: sh * (1 + .25 * k.direct) });
+  const sh = shotValue(s, t, h); if (back > 72) out.push({ t: 'shoot', P: sh, ev: sh, w: sh * (1 + .25 * k.direct) + (h.b ? (h.b.longshot && back < 88 && back > 74 ? .066 * open(press) : 0) + (h.b.finisher || h.b.poacher ? .008 : 0) : 0) });
   for (const a of lite ? [0, .8, -.8] : [0, .7, -.7, 1.5, -1.5, Math.PI]) {
     const x = clamp(h.x + (t === 'A' ? 1 : -1) * Math.cos(a) * 6.5, 1, 104), y = clamp(h.y + Math.sin(a) * 6.5, 1, 67); const [near] = nearest(opp, x, y), mid = nearest(opp, (h.x + x) / 2, (h.y + y) / 2)[0]; const P = h.r === 'GK' ? .5 : clamp(1 - .62 * Math.exp(-((Math.min(near, mid + 1) / 2.6) ** 2)), .3, .985) * (1 - (near > 6.5 ? .05 : .13) * sig((3.1 - press) * 2.2));
-    const ev = P * threat(U(t, x), V(t, y)) * open(near) - (1 - P) * lose(x, y); out.push({ t: 'carry', a, x, y, P, near, ev, w: ev - (k.direct > .7 ? .002 : 0) });
+    const Pc = h.q ? clamp(1 - (1 - P) * (1 - 1.1 * k0(h.q.drb)), .2, .99) : P, ev = Pc * threat(U(t, x), V(t, y)) * open(near) - (1 - Pc) * lose(x, y); out.push({ t: 'carry', a, x, y, P: Pc, near, ev, w: ev - (k.direct > .7 ? .002 : 0) + (h.b || k.pt ? carryLike(h, k, a, V(t, h.y), V(t, y), hu, press) : 0) });
   }
-  const Ph = clamp(1 - .35 * Math.exp(-((press / 2) ** 2)), .5, .97); const eh = Ph * threat(hu, V(t, h.y)) * open(press) - (1 - Ph) * lose(h.x, h.y); out.push({ t: 'hold', P: Ph, near: press, ev: eh, w: eh - .003 });
+  const Ph = clamp(1 - .35 * Math.exp(-((press / 2) ** 2)), .5, .97); const eh = Ph * threat(hu, V(t, h.y)) * open(press) - (1 - Ph) * lose(h.x, h.y); out.push({ t: 'hold', P: Ph, near: press, ev: eh, w: eh - .003 + (h.b && (h.b.tempo || h.b.holdup) ? .002 : 0) });
   return out.sort((a, b) => b.w - a.w);
 }
-function pickBall(s, R, lite) { const L = options(s, lite), T0 = lite ? .0025 : .0018; let w = L.slice(0, 6).map(o => Math.exp((o.w - L[0].w) / T0)), r = R() * w.reduce((a, b) => a + b); for (let i = 0; i < w.length; i++) if ((r -= w[i]) <= 0) return L[i]; return L[0]; }
+function pickBall(s, R, lite) { const L = options(s, lite), T0 = (lite ? .0025 : .0018) * (s.h && by(s, s.h).q ? 2.3 - 1.4 * k0(by(s, s.h).q.calm) : 1); let w = L.slice(0, 6).map(o => Math.exp((o.w - L[0].w) / T0)), r = R() * w.reduce((a, b) => a + b); for (let i = 0; i < w.length; i++) if ((r -= w[i]) <= 0) return L[i]; return L[0]; }
 
 /* ---------- Attackers without the ball ---------- */
+function habit(s, p, H, hu, hv, press, ol) { // bends the team position of a named player towards their own way of moving
+  const b = p.b, pt = s.tac[p.t].pt || nil, mine = Math.sign(H.v - 34) === Math.sign(hv - 34) || Math.abs(hv - 34) < 8, out = H.v < 34 ? 5 : 63; if (p.r === 'GK') return;
+  if (b.drop && FRONT[p.r] && hu < 74) { H.u = Math.max(H.u - 11, Math.min(H.u, hu + 5)); H.v += (34 - H.v) * .2; }
+  if (b.roam || pt.free && FRONT[p.r]) H.v += (hv - H.v) * (b.roam ? .32 : .12);
+  if (b.wide && hu > 35) H.v += (out - H.v) * .7; else if (b.cutin && hu > 62) H.v += (34 - H.v) * .3;
+  if ((b.overlap || pt.overlap) && (p.r === 'FB' || p.r === 'WB' || p.r === 'CB' && b.overlap && Math.abs(H.v - 34) > 10) && mine && hu > 42) { H.u = Math.min(H.u + (b.overlap ? 12 : 7), ol - .6, 97); H.v += (out - H.v) * .5; }
+  if (b.stepout && BACK[p.r] && press > 3 && hu > 25) { H.u += 7; }
+  if ((b.late || pt.laterun && !BACK[p.r]) && !FRONT[p.r] && hu > 68) { H.u = Math.min(Math.max(H.u, b.late ? 89 : 82), ol - .5); H.v += (34 - H.v) * .4; }
+  if (b.poacher && hu > 62) { H.u = Math.min(ol - .5, 96); H.v += (34 - H.v) * .5; }
+  H.u = clamp(H.u, 2, 103); H.v = clamp(H.v, 1.5, 66.5);
+}
 function planAttack(s, R, lite, noBall) {
   const h = by(s, s.h), t = h.t, k = s.tac[t], o = {}, opp = team(s, other(t)), ol = offside(s, t), [press] = nearest(opp, h.x, h.y), hu = U(t, h.x), dir = t === 'A' ? 1 : -1; let runs = 0;
   const depth = U(other(t), h.x) , maxRuns = press > 3 ? 2 : 1, quick = s.since < 4 && k.counter > .5, near = team(s, t).filter(p => p !== h && p.r !== 'GK').sort((a, b) => D(a, h) - D(b, h)).slice(0, 3);
+  const turn = k.pt && k.pt.rotate && Math.floor(s.beat / 3) % 2; // rotating teams swap neighbours every few moves
   for (const p of s.p) {
-    if (p.t !== t || p === h) continue; const H = home(s, p, s.b, true); let q = { ...place(t, H), why: 'keeps the team shape', k: 'shape' }; const pu = U(t, p.x);
+    if (p.t !== t || p === h) continue; const H = home(s, turn && p.rp && by(s, p.rp) ? by(s, p.rp) : p, s.b, true); if (p.b) habit(s, p, H, hu, V(t, h.y), press, ol); let q = { ...place(t, H), why: 'keeps the team shape', k: 'shape' }; const pu = U(t, p.x);
     if (p.r !== 'GK') {
-      if (FRONT[p.r] && runs < maxRuns && ol < 90 && pu < ol + .3 && pu > ol - 14 && (quick || R() < .25 + .35 * k.direct + (press > 4 ? .15 : 0))) { runs++; q = { x: U(t, Math.min(ol + 13, 99)), y: p.y + (34 - p.y) * .25, why: 'runs behind the defence', k: 'run' }; }
+      if (FRONT[p.r] && runs < maxRuns && ol < 90 && pu < ol + .3 && pu > ol - 14 && (quick || R() < .25 + .35 * k.direct + (press > 4 ? .15 : 0) + (p.b ? (p.b.runs ? .3 : 0) - (p.b.drop || p.b.rest ? .2 : 0) - (p.b.holdup ? .1 : 0) : 0))) { runs++; q = { x: U(t, Math.min(ol + 13, 99)), y: p.y + (34 - p.y) * .25, why: 'runs behind the defence', k: 'run' }; }
       else if (quick && FRONT[p.r]) q = { x: p.x + dir * 9, y: p.y, why: 'joins the counter-attack', k: 'run' };
       else if (!lite && near.includes(p) || lite && near[0] === p) { // offer a clear passing lane near home
         let best = -9, b = q; for (const [dx, dy] of [[0, 0], [5, 0], [-5, 0], [0, 5], [0, -5]]) { const x = clamp((q.x + p.x) / 2 + dx, 1, 104), y = clamp((q.y + p.y) / 2 + dy, 1.5, 66.5), P = passChance(opp, h.x, h.y, x, y, 0), e = P * threat(U(t, x), V(t, y)) * open(nearest(opp, x, y)[0]) + P * .012 - hyp(x - q.x, y - q.y) * .0004; if (e > best) { best = e; b = { x, y, why: 'offers a clear passing angle', k: 'support' }; } } q = b;
@@ -119,29 +157,29 @@ function planDefend(s, R, lite, fix) { // fix: orders already given by the user,
   const h = by(s, s.h), a = h.t, t = other(a), k = s.tac[t], o = {}, us = team(s, t), them = team(s, a), ball = s.b, bu = U(t, ball.x), dir = t === 'A' ? -1 : 1, gx = t === 'A' ? 0 : 105; // dir: towards own goal
   const H = {}, free = new Set(); let fast = s.since < 3;
   const [pd] = nearest(us, h.x, h.y), facing = h.vx * (a === 'A' ? 1 : -1), closed = pd < 2.6 || facing < -1.5;
-  for (const p of us) { H[p.id] = place(t, home(s, p, ball, false)); if (fix && fix[p.id]) continue; if (p.r !== 'GK') free.add(p); else o[p.id] = { t: 'move', ...H[p.id], why: 'guards the goal and the space behind', k: 'shape' }; }
+  for (const p of us) { const Z = home(s, p, ball, false); if (p.b && p.b.rest && FRONT[p.r]) Z.u = Math.min(Z.u + 13, 62); H[p.id] = place(t, Z); if (fix && fix[p.id]) continue; if (p.r !== 'GK') free.add(p); else o[p.id] = { t: 'move', ...H[p.id], why: 'guards the goal and the space behind', k: 'shape' }; }
   // 1. Read the attack: who would hurt us most if the ball got there?
   const danger = them.filter(m => m !== h && m.r !== 'GK').map(m => { const x = m.x + m.vx * .6, y = m.y + m.vy * .6, P = passChance(us, h.x, h.y, x, y, 0), L = hyp(x - h.x, y - h.y), P2 = L > 20 ? passChance(us, h.x, h.y, x, y, 1) : 0; const hab = s.habit && s.habit[m.r] ? 1 + Math.min(.6, s.habit[m.r]) : 1; return { m, x, y, P: Math.max(P, P2), g: threat(U(a, x), V(a, y)) * hab, v: Math.max(P, P2, .25) * threat(U(a, x), V(a, y)) * hab }; }).sort((p, q) => q.v - p.v);
   const wide = V(t, ball.y) < 13 || V(t, ball.y) > 55, trap = wide && bu > 25 && k.press > .45, engage = bu < 42 + 62 * k.press;
   const gd = Math.max(1, hyp(gx - h.x, 34 - h.y)), gix = (gx - h.x) / gd, giy = (34 - h.y) / gd;
   const take = (f) => { let b = 1e9, w = null; for (const p of free) { const c = f(p); if (c < b) { b = c; w = p; } } if (w) free.delete(w); return w; };
   // 2. One player goes to the ball, on a path that hides the most dangerous pass
-  const userPress = fix && Object.values(fix).some(q => q.t === 'jockey' || q.t === 'tackle'), marked = new Set(fix ? Object.values(fix).map(q => q.mark) : []); const P1 = userPress ? null : take(p => { const late = (p.x - h.x) * (a === 'A' ? 1 : -1) < 0 ? 3 : 0; return hyp(p.x + p.vx * .35 - h.x, p.y + p.vy * .35 - h.y) + late + (p.r === 'CB' || p.r === 'SW' ? (bu < 30 ? 1 : 6) : 0) + .15 * hyp(H[p.id].x - h.x, H[p.id].y - h.y); });
+  const userPress = fix && Object.values(fix).some(q => q.t === 'jockey' || q.t === 'tackle'), marked = new Set(fix ? Object.values(fix).map(q => q.mark) : []); const P1 = userPress ? null : take(p => { const late = (p.x - h.x) * (a === 'A' ? 1 : -1) < 0 ? 3 : 0; return hyp(p.x + p.vx * .35 - h.x, p.y + p.vy * .35 - h.y) + late + (p.r === 'CB' || p.r === 'SW' ? (bu < 30 ? 1 : 6) : 0) + .15 * hyp(H[p.id].x - h.x, H[p.id].y - h.y) + (p.b ? (p.b.rest ? 5 : 0) - (p.b.press ? 1.6 : 0) - (p.b.tackler ? .6 : 0) : 0); });
   if (P1) {
     const near = D(P1, h);
     if (engage || near < 6) {
       const th = danger.find(d => hyp(d.x - h.x, d.y - h.y) < 24) || danger[0]; let sx = gix, sy = giy; if (th) { const L = Math.max(1, hyp(th.x - h.x, th.y - h.y)); sx = gix * .65 + (th.x - h.x) / L * .5; sy = giy * .65 + (th.y - h.y) / L * .5; const n = hyp(sx, sy) || 1; sx /= n; sy /= n; }
       const cover = us.some(q => q !== P1 && q.r !== 'GK' && D(q, h) < 9 && (q.x - h.x) * (gx - h.x) > 0), box = bu < 24, go = near < (box ? 4 : 3.2) && (box || hyp(h.vx, h.vy) < 2.5 || facing < 0 || trap) && cover && R() < (box ? .8 : .35 + .5 * k.press);
-      o[P1.id] = { t: go ? 'tackle' : 'jockey', sx, sy, gap: go ? 0 : clamp(near * .35, 1.1, 2.2), fast: 1, why: go ? 'tackles now, because a teammate covers' : th ? `closes the ball and hides the pass to the ${Forms.ROLE[th.m.r].toLowerCase()}` : 'closes the ball', k: go ? 'tackle' : 'press', see: th && th.m.id };
+      o[P1.id] = { t: go ? 'tackle' : 'jockey', sx, sy, gap: go ? 0 : clamp(near * .35, 1.1, 2.2), fast: 1, why: go ? 'tackles now, because a teammate covers' : th ? `closes the ball and hides the pass to ${the(th.m)}` : 'closes the ball', k: go ? 'tackle' : 'press', see: th && th.m.id };
     } else o[P1.id] = { t: 'move', x: (H[P1.id].x + h.x + gix * 9) / 2, y: (H[P1.id].y + h.y + giy * 9) / 2, why: 'screens the centre and waits for the moment to press', k: 'screen' };
   }
   // 3. Cover behind the first defender
-  const P2 = take(p => hyp(p.x - h.x - gix * 6, p.y - h.y - giy * 6) + (p.r === 'ST' ? 5 : 0));
+  const P2 = take(p => hyp(p.x - h.x - gix * 6, p.y - h.y - giy * 6) + (p.r === 'ST' ? 5 : 0) + (p.b ? (p.b.rest ? 6 : 0) - (p.b.reader ? 1.2 : 0) : 0));
   if (P2) { const b = H[P2.id], cx = h.x + gix * 6.5, cy = h.y + giy * 6.5, w = hyp(P2.x - cx, P2.y - cy) < 14 ? .75 : .25; o[P2.id] = bu < 20 && D(P2, h) < 4 ? { t: 'jockey', sx: gix, sy: giy, gap: 1.1, fast: 1, why: 'blocks the shot', k: 'press' } : { t: 'move', x: b.x + (cx - b.x) * w, y: b.y + (cy - b.y) * w, fast: fast || w > .5, why: 'covers behind the first defender', k: 'cover' }; }
   // 4. Counter-press or wide trap: two more close the nearest exits
   if ((fast && k.counterpress > .5 && bu > 30) || trap) for (const d of danger.filter(d => hyp(d.x - h.x, d.y - h.y) < 20).sort((p, q) => q.P - p.P).slice(0, k.counterpress > .8 && fast ? 3 : 2)) {
     const ix = h.x + (d.x - h.x) * .62, iy = h.y + (d.y - h.y) * .62, p = take(p => hyp(p.x - ix, p.y - iy) + (p.r === 'CB' ? 6 : 0)); if (!p) break; if (hyp(p.x - ix, p.y - iy) > 15) { free.add(p); continue; }
-    o[p.id] = { t: 'move', x: ix, y: iy, fast: 1, why: trap ? `springs the trap by closing the exit to the ${Forms.ROLE[d.m.r].toLowerCase()}` : `counter-presses and closes the ${Forms.ROLE[d.m.r].toLowerCase()}`, k: 'trap', see: d.m.id };
+    o[p.id] = { t: 'move', x: ix, y: iy, fast: 1, why: trap ? `springs the trap by closing the exit to ${the(d.m)}` : `counter-presses and closes ${the(d.m)}`, k: 'trap', see: d.m.id };
   }
   // 5. Mark the most dangerous receivers, goal-side and close enough to intercept
   const reachM = k.mark === 'man' ? 24 : k.mark === 'mixed' ? 15 : 10.5;
@@ -150,11 +188,11 @@ function planDefend(s, R, lite, fix) { // fix: orders already given by the user,
     const tx = d.x + (gx - d.x) / dg * tight + (h.x - d.x) / Math.max(1, bl) * .5, ty = d.y + (34 - d.y) / dg * tight + (h.y - d.y) / Math.max(1, bl) * .8;
     const p = take(p => hyp(p.x - tx, p.y - ty) + .7 * hyp(H[p.id].x - tx, H[p.id].y - ty) + (FRONT[p.r] && mu < 35 ? 6 : 0)); if (!p) break;
     if (hyp(H[p.id].x - tx, H[p.id].y - ty) > reachM || (mu > bu + 14 && k.mark !== 'man')) { free.add(p); continue; }
-    o[p.id] = { t: 'move', x: tx, y: ty, mark: m.id, fast: fast || d.v > .02 || hyp(m.vx, m.vy) > 4, why: `marks the ${Forms.ROLE[m.r].toLowerCase()}, staying between them and the goal`, k: 'mark', see: m.id };
+    o[p.id] = { t: 'move', x: tx, y: ty, mark: m.id, fast: fast || d.v > .02 || hyp(m.vx, m.vy) > 4, why: `marks ${the(m)}, staying between them and the goal`, k: 'mark', see: m.id };
   }
   // 6. Everyone else holds the block but leans into the likeliest passing lane
   for (const p of free) { const b = H[p.id]; let x = b.x, y = b.y, why = 'holds the block', kk = 'shape', see;
-    if (!BACK[p.r]) for (const d of danger.slice(0, 3)) { const L = Math.max(1, hyp(d.x - h.x, d.y - h.y)), al = clamp(((b.x - h.x) * (d.x - h.x) + (b.y - h.y) * (d.y - h.y)) / (L * L), .25, .85), ix = h.x + al * (d.x - h.x), iy = h.y + al * (d.y - h.y); if (hyp(ix - b.x, iy - b.y) < 7) { x = ix; y = iy; why = `blocks the passing lane to the ${Forms.ROLE[d.m.r].toLowerCase()}`; kk = 'lane'; see = d.m.id; break; } }
+    if (!BACK[p.r]) for (const d of danger.slice(0, 3)) { const L = Math.max(1, hyp(d.x - h.x, d.y - h.y)), al = clamp(((b.x - h.x) * (d.x - h.x) + (b.y - h.y) * (d.y - h.y)) / (L * L), .25, .85), ix = h.x + al * (d.x - h.x), iy = h.y + al * (d.y - h.y); if (hyp(ix - b.x, iy - b.y) < 7) { x = ix; y = iy; why = `blocks the passing lane to ${the(d.m)}`; kk = 'lane'; see = d.m.id; break; } }
     o[p.id] = { t: 'move', x, y, fast, why, k: kk, see }; }
   // 7. The back line moves together: step up when the ball is closed down, drop when it is free
   const line = us.filter(p => BACK[p.r]); if (line.length > 1) {
@@ -179,7 +217,7 @@ function resolve(s0, o, R, rec) {
     if (i >= T && !fly && !loose) break;
     if (ho.t === 'pass' && i === 2 && s.h === start && !fly) {
       const r = by(s, ho.to), ru = U(t, r.x); if (ru > offside(s, t) + .3 && ru > 52.5) { s.out = { type: 'offside', t, who: r.id }; ev.push({ t: 'offside', who: r.id }); break; }
-      const near = nearest(P.filter(q => q.t !== t), h.x, h.y)[0], L = hyp(ho.x - h.x, ho.y - h.y), e = L * (ho.loft ? .05 : .028) * (near < 2 ? 1.7 : 1), x = clamp(ho.x + (R() + R() - 1) * e * 1.5, .5, 104.5), y = clamp(ho.y + (R() + R() - 1) * e * 1.5, .5, 67.5), l = Math.max(.1, hyp(x - h.x, y - h.y)), sp = ho.loft ? 19 : 16;
+      const near = nearest(P.filter(q => q.t !== t), h.x, h.y)[0], L = hyp(ho.x - h.x, ho.y - h.y), e = L * (ho.loft ? .05 : .028) * (near < 2 ? 1.7 - .8 * k0(Q(h).tec) : 1) * (1 - .9 * k0(ho.ahead ? Q(h).thr : ho.loft ? Q(h).lng : Q(h).pas)), x = clamp(ho.x + (R() + R() - 1) * e * 1.5, .5, 104.5), y = clamp(ho.y + (R() + R() - 1) * e * 1.5, .5, 67.5), l = Math.max(.1, hyp(x - h.x, y - h.y)), sp = ho.loft ? 19 : 16;
       fly = { x, y, ux: (x - h.x) / l, uy: (y - h.y) / l, left: l, L: l, sp, loft: ho.loft, to: r.id, at: i, cut: {} }; s.h = null; ev.push({ t: 'pass', who: h.id, to: r.id, loft: ho.loft });
       for (const q of P) if (q.t !== t && !(q.stun > 0)) { // can this defender read the pass and get there?
         let b = null; for (let a = ho.loft ? l : 2; a <= l; a += 1.5) { const px = h.x + fly.ux * a, py = h.y + fly.uy * a, m = a / sp - .25 - Math.max(0, hyp(q.x - px, q.y - py) - .7) / 5.8; if (m > -.12 && (!b || m > b.m + .05)) b = { x: px, y: py, m }; } if (b) fly.cut[q.id] = b; }
@@ -192,18 +230,19 @@ function resolve(s0, o, R, rec) {
       if (loose) { if (D(p, s.b) < 14) { tx = s.b.x; ty = s.b.y; v = p.sp; } } else if (fly && p.id === fly.to) { tx = fly.x; ty = fly.y; v = p.sp; }
       else if (fly && fly.cut[p.id] && i > fly.at + 2) { tx = fly.cut[p.id].x; ty = fly.cut[p.id].y; v = p.sp; }
       else if (p.id === s.h) { v = p.sp * .78; if (q.t === 'carry' && !turned) { tx = q.x; ty = q.y; } else if (turned) { tx = p.x + (p.t === 'A' ? 3 : -3); } }
+      else if (q.go && i > 3) { tx = p.x + (p.t === 'A' ? 4 : -4); ty = p.y + (34 - p.y) * .05; v = p.sp; } // one-two: pass and go
       else if (q.t === 'jockey' || q.t === 'tackle') { const b = hp || s.b, lead = hp ? Math.min(.45, D(p, hp) / 9) : 0; tx = b.x + (hp ? hp.vx * lead : 0) + q.sx * q.gap; ty = b.y + (hp ? hp.vy * lead : 0) + q.sy * q.gap; v = p.sp; }
       else if (q.mark) { const m = by(s, q.mark); tx = q.x + (m.ox - by(s0, q.mark).x); ty = q.y + (m.oy - by(s0, q.mark).y); } else if (q.x != null) { tx = q.x; ty = q.y; }
       if (i < 2 && p.t !== t) { tx = p.x + p.vx * .3; ty = p.y + p.vy * .3; } steer(p, tx, ty, v);
     }
     if (fly) {
       const st = Math.min(fly.sp * DT, fly.left); s.b = { x: s.b.x + fly.ux * st, y: s.b.y + fly.uy * st }; fly.left -= st; const r = by(s, fly.to), low = !fly.loft || fly.left < 2.5; let cut = null;
-      if (low) for (const q of P) if (q.t !== t && !(q.stun > 0) && !tried['b' + q.id] && D(q, s.b) < (q.r === 'GK' ? 1.6 : 1)) { tried['b' + q.id] = 1; if (R() < (fly.loft ? (D(q, s.b) < D(r, s.b) ? .85 : .5) : .7)) { cut = q; break; } }
+      if (low) for (const q of P) if (q.t !== t && !(q.stun > 0) && !tried['b' + q.id] && D(q, s.b) < (q.r === 'GK' ? 1.6 : 1)) { tried['b' + q.id] = 1; if (R() < (fly.loft ? (D(q, s.b) < D(r, s.b) ? .85 : .5) : .7) * (q.q || r.q ? 1 + .4 * k0(Q(q).read) + (fly.loft ? .3 * (k0(Q(q).air) - k0(Q(r).air)) : 0) - .15 * k0(Q(r).tec) : 1)) { cut = q; break; } }
       if (cut) { won(cut, 'intercepted'); turned = true; } else if (low && D(r, s.b) < 1.2 && fly.left < 4) { fly = null; s.h = r.id; turned = true; ev.push({ t: 'received', who: r.id }); } else if (fly.left <= .01) { fly = null; loose = true; }
     } else if (loose) { let c = null, cd = 1.1; for (const p of P) if (!(p.stun > 0)) { const d = D(p, s.b); if (d < cd) { cd = d; c = p; } } if (c) { if (c.t !== t) won(c, 'intercepted'); else { s.h = c.id; loose = false; ev.push({ t: 'received', who: c.id }); } turned = true; } }
     if (s.h && !fly && !loose) { h = by(s, s.h); s.b = { x: h.x, y: h.y };
       for (const q of P) { if (q.t === h.t || q.stun > 0 || tried[q.id] || turned && i > T) continue; const d = D(q, h), go = (o[q.id] || {}).t === 'tackle'; if (d > (go ? 1.5 : 1.25)) continue; tried[q.id] = 1;
-        const goal = Math.abs(q.x - U(q.t, 0)) < Math.abs(h.x - U(q.t, 0)), hv = hyp(h.vx, h.vy), help = P.some(z => z.t === q.t && z !== q && z.r !== 'GK' && D(z, h) < 3.5); const w = (go ? .33 : .06) + (goal ? .05 : -.1) + (help ? .08 : 0) + (hv < 2 && go ? .06 : 0) - ((o[h.id] || {}).t === 'hold' && go ? .1 : 0) + (h.r === 'GK' ? .25 : 0);
+        const goal = Math.abs(q.x - U(q.t, 0)) < Math.abs(h.x - U(q.t, 0)), hv = hyp(h.vx, h.vy), help = P.some(z => z.t === q.t && z !== q && z.r !== 'GK' && D(z, h) < 3.5); const w = (go ? .33 : .06) + (goal ? .05 : -.1) + (help ? .08 : 0) + (hv < 2 && go ? .06 : 0) - ((o[h.id] || {}).t === 'hold' && go ? .1 : 0) + (h.r === 'GK' ? .25 : 0) + (q.q || h.q ? (go ? .3 : .09) * (k0(Q(q).tck) - k0(Q(h).drb)) - .06 * k0(Q(h).str) : 0);
         if (R() < w) { won(q, 'tackled'); turned = true; break; } if (go) { q.stun = .8; q.vx *= .3; q.vy *= .3; ev.push({ t: 'beaten', who: q.id }); } else if (goal && hv > 1) { h.vx *= .5; h.vy *= .5; } } }
     snap();
   }
@@ -247,6 +286,8 @@ function adapt(s, t, st, score, leftShare) {
 }
 /* Where does each side have more players? Three thirds by three lanes, seen from team A. */
 function numbers(s) { const g = []; for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) { const c = { i, j, A: 0, B: 0 }; for (const p of s.p) if (p.r !== 'GK' && Math.min(2, Math.floor(p.x / 35)) === i && (p.y < 20 ? 0 : p.y > 48 ? 2 : 1) === j) c[p.t]++; g.push(c); } return g; }
-const api = { rng, DT, other, U, V, D, hyp, clamp, team, by, clone, threat, shotValue, passChance, nearest, offside, home, place, create, arrange, give, restart, options, planAttack, planDefend, plan, resolve, worth, look, after, blank, tally, phase, lab, adapt, numbers, BACK, WIDE, FRONT, ROLE: Forms.ROLE };
+/* What is on the mind of the player with the ball: each option with the chance that this player picks it. */
+function mind(s) { const L = options(s).slice(0, 6), h = by(s, s.h), T0 = .0018 * (h.q ? 2.3 - 1.4 * k0(h.q.calm) : 1), w = L.map(o => Math.exp((o.w - L[0].w) / T0)), n = w.reduce((a, b) => a + b); return L.map((o, i) => ({ ...o, p: w[i] / n })); }
+const api = { mind, cast, the, rng, DT, other, U, V, D, hyp, clamp, team, by, clone, threat, shotValue, passChance, nearest, offside, home, place, create, arrange, give, restart, options, planAttack, planDefend, plan, resolve, worth, look, after, blank, tally, phase, lab, adapt, numbers, BACK, WIDE, FRONT, ROLE: Forms.ROLE };
 if (typeof module !== 'undefined') module.exports = api; else root.Team = api;
 })(typeof self !== 'undefined' ? self : this);

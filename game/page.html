@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Football tactical chess</title>
-<meta name="claude:search" content="A football tactics game and coach. Play an 11v11 tactical chess match, Team A against Team B, with any of 38 formations and 14 philosophies. Train 13 positions with over 500 situations each, solve team problems, and study formations, 41 great teams from history with sources, and animated plays. Every decision gets a grade and an explanation. Includes 1v1 and 2v2 duels.">
+<meta name="claude:search" content="A football tactics game and coach. Play an 11v11 tactical chess match against history: 368 real teams from the 1920s to 2026, including the last four of every European Cup and Champions League, with over 2,500 players who act by their own habits. Each named player has 480 situations. Also 38 formations, 14 philosophies, 13 positions to train, team problems, 1v1 and 2v2 duels, and animated plays. Every decision gets a grade and an explanation.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
@@ -37,7 +37,7 @@ label{font-size:15px;color:var(--soft)}.check{display:flex;gap:10px;align-items:
 .score{display:flex;justify-content:space-between;font:700 28px 'Barlow Condensed',Impact,sans-serif}.score span:first-child{color:var(--you)}.score span:last-child{color:#ff8a81}
 details{border-top:1px solid var(--line);padding-top:4px}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}summary::before{content:'+';width:1.2em;color:var(--you)}details[open]>summary::before{content:'–'}details>*+*{margin-top:8px}
 .rng{display:grid;margin-top:10px}.rng input{width:100%;height:36px;accent-color:var(--you)}.ends{display:flex;justify-content:space-between;font-size:14px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:6px 8px 6px 0;border-bottom:1px solid var(--line)}
-.cap{font-size:18px;font-weight:600;min-height:3em}.cmp{display:grid;gap:10px}#coach{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:10px;max-width:720px}#chat{display:grid;gap:8px}.mine{font-weight:600;color:var(--you)}.ans{white-space:pre-wrap}.src{display:block;padding:8px 0}#askform{display:grid;gap:8px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 10px;font-size:14px;color:var(--soft);margin-top:6px;line-height:1.25}.nums b{display:block;color:var(--ink);font-size:18px}input[type=search]{width:100%;min-height:44px;font:16px Barlow,system-ui,sans-serif;background:var(--deep);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px}.cap{font-size:18px;font-weight:600;min-height:3em}.cmp{display:grid;gap:10px}#coach{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:10px;max-width:720px}#chat{display:grid;gap:8px}.mine{font-weight:600;color:var(--you)}.ans{white-space:pre-wrap}.src{display:block;padding:8px 0}#askform{display:grid;gap:8px}
 [hidden]{display:none!important}
 @media(max-width:679px){.stage{position:sticky;top:0;z-index:2;background:var(--bg);padding-block:6px}#pitch{max-height:42vh}#bd{max-height:46vh}#pn{scroll-margin-top:calc(46vh + 12px)}#end{scroll-margin-top:calc(42vh + 20px)}h1{font-size:28px}h2{font-size:24px}#brief{font-size:15px;line-height:1.4}.set label:first-child{grid-column:1/-1}.set{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:680px){.play{grid-template-columns:minmax(0,1.35fr) minmax(260px,1fr);align-items:start}.cols{grid-template-columns:1fr 1fr}header{grid-template-columns:auto minmax(0,640px);justify-content:space-between;align-items:end}#tabs{grid-template-columns:repeat(6,auto)}#main .stage{position:sticky;top:12px}#bd{max-height:calc(100vh - 24px)}}
 </style></head><body><main>
@@ -64,6 +64,8 @@ details{border-top:1px solid var(--line);padding-top:4px}summary{min-height:44px
 <script>/*TEAM*/</script>
 <script>/*SCEN*/</script>
 <script>/*LIB*/</script>
+<script>/*LEGDATA*/</script>
+<script>/*LEG*/</script>
 <script>/*HIST*/</script>
 <script>/*PLAYS*/</script>
 <script>/*DATA*/</script>

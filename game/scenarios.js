@@ -62,13 +62,13 @@ const S = [
   ask: 'They attacked with many players. What do you do?', learn: 'Look long first. If the counter is not there, slow the game and let your team breathe.', pro: 'A flat, early throw or pass into a runner’s path beats a high kick that everyone can chase.' },
 ];
 const TPL = Object.fromEntries(S.map(t => [t.k, t])), forRole = r => S.filter(t => t.r.split(' ').includes(r)), pick = (L, R) => L[Math.floor(R() * L.length)], PH = Object.keys(Forms.P);
-function build(role, k, seed) {
+function build(role, k, seed, real) { // real = { a, b, me }: two historical teams instead of random systems
   const t = TPL[k], R = T.rng(seed * 977 + role.charCodeAt(0) * 31 + (role.charCodeAt(1) || 0)), fa = pick(Forms.keys.filter(f => Forms.parse(f).some(p => p.r === role)), R), fb = pick(Forms.keys, R), pa = pick(t.own || PH, R), pb = pick(t.opp || PH, R);
-  const s = T.create({ a: { f: fa, ph: Forms.P[pa] }, b: { f: fb, ph: Forms.P[pb] }, seed }), min = 3 + Math.floor(R() * 88), diff = pick([-1, 0, 0, 1, -2, 1], R); if (t.line) s.tac.B.line = Math.max(.75, s.tac.B.line);
-  s.care = min > 65 ? diff > 0 ? 1.6 : diff < 0 ? .7 : 1 : 1; const ours = team => s.p.filter(p => p.t === team), me = pick(ours('A').filter(p => p.r === role), R), own = t.side === 'def' ? 'B' : 'A'; let h = null, ok = false;
-  for (let i = 0; i < 14 && !ok; i++) {
+  const s = T.create(real ? { a: real.a, b: real.b, seed } : { a: { f: fa, ph: Forms.P[pa] }, b: { f: fb, ph: Forms.P[pb] }, seed }), min = 3 + Math.floor(R() * 88), diff = pick([-1, 0, 0, 1, -2, 1], R); if (t.line) s.tac.B.line = Math.max(.75, s.tac.B.line);
+  s.care = min > 65 ? diff > 0 ? 1.6 : diff < 0 ? .7 : 1 : 1; const ours = team => s.p.filter(p => p.t === team), me = real ? T.by(s, real.me) : pick(ours('A').filter(p => p.r === role), R), own = t.side === 'def' ? 'B' : 'A'; let h = null, ok = false;
+  for (let i = 0; i < (real ? 40 : 14) && !ok; i++) {
     const u = t.u[0] + R() * (t.u[1] - t.u[0]), m = R() < .5, v = t.v === 'wide' ? (m ? 3 + R() * 11 : 65 - R() * 11) : t.v === 'in' ? 18 + R() * 32 : 5 + R() * 58; T.arrange(s, own, own === 'A' ? u : 105 - u, own === 'A' ? v : 68 - v, R, 2); const bx = s.b.x, by = s.b.y;
-    if (t.side === 'on') { if (role === 'GK' ? u > 16 || v < 16 || v > 52 : hyp(me.x - bx, me.y - by) > 15) continue; h = me; }
+    if (t.side === 'on') { if (role === 'GK' ? u > 16 || v < 16 || v > 52 : hyp(me.x - bx, me.y - by) > (real && real.loose ? 26 : 15)) continue; h = me; }
     else { h = ours(own).filter(p => p !== me && (p.r !== 'GK' || (own === 'A' ? u : 105 - u) < 17)).sort((a, b) => hyp(a.x - bx, a.y - by) - hyp(b.x - bx, b.y - by))[0]; const d = hyp(me.x - bx, me.y - by); if (t.near && (d < t.near[0] || d > t.near[1])) continue; if (t.side === 'off' && (d < 5 || d > 36)) continue; if (hyp(h.x - bx, h.y - by) > 16) continue; }
     ok = true; h.x = bx; h.y = by;
   }
@@ -80,10 +80,11 @@ function build(role, k, seed) {
 }
 /* What could this player reasonably do? */
 function choices(s, id) {
-  const me = T.by(s, id), h = T.by(s, s.h), out = [], low = r => Forms.ROLE[r].toLowerCase(), side = p => p.y > 48 ? 'left ' : p.y < 20 ? 'right ' : '', who = p => side(p) + low(p.r), add = (k, n, o, to) => { if (!out.some(x => x.n === n)) out.push({ k, n, o: { ...o, k: o.t === 'move' ? 'user' : o.k }, to }); }, mv = (x, y) => ({ t: 'move', x: clamp(x, 1, 104), y: clamp(y, 1, 67), fast: 1 });
+  const me = T.by(s, id), h = T.by(s, s.h), out = [], low = r => Forms.ROLE[r].toLowerCase(), side = p => p.y > 48 ? 'left ' : p.y < 20 ? 'right ' : '', who = p => p.n || 'the ' + side(p) + low(p.r), add = (k, n, o, to) => { if (!out.some(x => x.n === n)) out.push({ k, n, o: { ...o, k: o.t === 'move' ? 'user' : o.k }, to }); }, mv = (x, y) => ({ t: 'move', x: clamp(x, 1, 104), y: clamp(y, 1, 67), fast: 1 });
   if (h.id === id) {
     const L = T.options(s), P = L.filter(o => o.t === 'pass'), want = [...P.slice(0, 3), P.slice().sort((a, b) => b.P - a.P)[0], P.filter(o => o.P > .3).sort((a, b) => b.x - a.x)[0]].filter(Boolean);
-    for (const o of want) add('pass', `Pass ${o.ahead ? 'into space for' : 'to'} the ${who(T.by(s, o.to))}${o.loft && T.D(o, h) > 24 ? ' (long)' : ''}`, o, o.to);
+    for (const o of want) add('pass', `Pass ${o.ahead ? 'into space for' : 'to'} ${who(T.by(s, o.to))}${o.loft && T.D(o, h) > 24 ? ' (long)' : ''}`, o, o.to);
+    if (me.q) { const w = P.filter(o => !o.loft && !o.ahead && T.D(o, h) < 18).sort((a, b) => ((me.pal && me.pal[b.to] ? .01 : 0) + b.ev) - ((me.pal && me.pal[a.to] ? .01 : 0) + a.ev))[0]; if (w) add('onetwo', `One-two with ${who(T.by(s, w.to))}`, { ...w, go: 1 }, w.to); }
     const c = L.filter(o => o.t === 'carry'), f = c.filter(o => Math.cos(o.a) > .7)[0], w = c.filter(o => Math.cos(o.a) <= .7 && Math.cos(o.a) > -.5)[0], b = c.find(o => o.a === Math.PI); if (f) add('carry', 'Carry the ball forward', f); if (w) add('carry', Math.abs(w.y - 34) < Math.abs(h.y - 34) ? 'Carry it inside' : 'Carry it outside', w); if (b && T.nearest(s.p.filter(p => p.t === 'B'), h.x, h.y)[0] < 4) add('carry', 'Turn back', b);
     const sh = L.find(o => o.t === 'shoot'); if (sh) add('shoot', 'Shoot', sh); add('hold', me.r === 'GK' ? 'Wait with the ball' : 'Protect the ball', { t: 'hold' }); return out;
   }
@@ -96,8 +97,8 @@ function choices(s, id) {
   const d = Math.max(.5, D(me, h)), g = Math.max(1, hyp(h.x, 34 - h.y)), gx = -h.x / g, gy = (34 - h.y) / g;
   if (me.r === 'GK') { const at = (e, n, k) => add(k, n, mv(h.x + gx * (g - e), h.y + gy * (g - e))); add('stay', 'Stay where you are', { t: 'hold' }); at(1.2, 'Stay on your line', 'line'); at(4.5, 'Come out and narrow the angle', 'narrow'); if (h.x > 28) at(15, 'Move up and sweep', 'sweep'); else at(9, 'Rush out', 'rush'); add('centre', 'Protect the middle of the goal', mv(2, 34)); if (Math.abs(h.y - 34) > 12) add('post', 'Guard the near post', mv(1, h.y > 34 ? 37 : 31)); return out; }
   const them = s.p.filter(p => p.t === 'B' && p !== h && p.r !== 'GK').map(p => ({ p, v: T.threat(105 - p.x, 68 - p.y) * Math.max(.25, T.passChance(s.p.filter(q => q.t === 'A' && q !== me), h.x, h.y, p.x, p.y)) / (4 + D(p, me)) })).sort((a, b) => b.v - a.v);
-  if (d < 24) { const m = them[0]; let sx = gx * .65 + (m.p.x - h.x) / Math.max(1, D(m.p, h)) * .5, sy = gy * .65 + (m.p.y - h.y) / Math.max(1, D(m.p, h)) * .5, n = hyp(sx, sy) || 1; add('press', `Close the ball and hide the pass to the ${who(m.p)}`, { t: 'jockey', sx: sx / n, sy: sy / n, gap: clamp(d * .3, 1.1, 2), fast: 1, k: 'press' }); } if (d < 7) add('tackle', 'Tackle now', { t: 'tackle', sx: gx, sy: gy, gap: 0, fast: 1, k: 'tackle' });
-  for (const m of them.slice(0, 2)) { const p = m.p, l = Math.max(1, hyp(p.x, 34 - p.y)); if (D(p, me) < 18) add('mark', `Mark the ${who(p)}`, { ...mv(p.x - p.x / l * 1.8, p.y + (34 - p.y) / l * 1.8), mark: p.id }, p.id); } { const p = them[0].p; add('lane', `Block the pass to the ${who(p)}`, mv(h.x + (p.x - h.x) * .5, h.y + (p.y - h.y) * .5), p.id); }
+  if (d < 24) { const m = them[0]; let sx = gx * .65 + (m.p.x - h.x) / Math.max(1, D(m.p, h)) * .5, sy = gy * .65 + (m.p.y - h.y) / Math.max(1, D(m.p, h)) * .5, n = hyp(sx, sy) || 1; add('press', `Close the ball and hide the pass to ${who(m.p)}`, { t: 'jockey', sx: sx / n, sy: sy / n, gap: clamp(d * .3, 1.1, 2), fast: 1, k: 'press' }); } if (d < 7) add('tackle', 'Tackle now', { t: 'tackle', sx: gx, sy: gy, gap: 0, fast: 1, k: 'tackle' });
+  for (const m of them.slice(0, 2)) { const p = m.p, l = Math.max(1, hyp(p.x, 34 - p.y)); if (D(p, me) < 18) add('mark', `Mark ${who(p)}`, { ...mv(p.x - p.x / l * 1.8, p.y + (34 - p.y) / l * 1.8), mark: p.id }, p.id); } { const p = them[0].p; add('lane', `Block the pass to ${who(p)}`, mv(h.x + (p.x - h.x) * .5, h.y + (p.y - h.y) * .5), p.id); }
   add('cover', 'Cover behind the first defender', mv(h.x + gx * 7, h.y + gy * 7)); add('drop', 'Drop towards your goal', mv(me.x - 8, me.y + (34 - me.y) * .2)); add('stay', 'Hold your position', { t: 'hold' }); if (T.BACK[me.r]) add('step', 'Step up', mv(me.x + 4.5, me.y)); return out;
 }
 const DEEP = 2, value = (s, id, o, n, seed) => T.look(s, { [id]: o }, 'A', n, seed, DEEP);

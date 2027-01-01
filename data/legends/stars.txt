@@ -1,0 +1,356 @@
+# Hand-written behaviour profiles for well-known players: name|tags|one signature habit. Our reading, not measured data.
+# pace slow dribbler cutin outside carry trick pressres shortpass longpass through switch crosser vision finisher longshot poacher header volley freekick drop runs roam late wide overlap stepout holdup tackler reader press rest leader strong tempo risk calm twofoot left right
+Lamine Yamal|dribbler cutin trick crosser through vision left wide risk pressres|Receives wide on the right with his left foot, stops his marker dead, then curls a shot, slips a pass inside or crosses with the outside of the foot.
+Pedri|pressres shortpass through vision tempo calm roam press|Turns away from pressure with a small feint and finds the pass between two lines.
+Raphinha|runs press longshot crosser left pace late|Starts on the left, then sprints inside behind the line again and again.
+Robert Lewandowski|finisher poacher holdup header calm drop right|Loses his marker with a late step and finishes with few touches.
+Dani Olmo|roam onetwo trick finisher through late twofoot|Receives on the half-turn between the lines and shoots or combines at once.
+Pau Cubarsí|longpass through reader calm stepout|Breaks the midfield line with firm passes from centre-back.
+Jules Koundé|overlap pace tackler crosser reader|Runs outside Yamal to pull the second defender away.
+Frenkie de Jong|carry pressres shortpass tempo calm|Takes the ball from the defenders and carries it past the first press.
+Iñigo Martínez|longpass left tackler reader leader|Steps up early to hold the high line, and passes long with his left foot.
+Alejandro Balde|pace overlap dribbler left carry|Overlaps at full speed on the left.
+Lionel Messi|dribbler cutin trick through vision finisher freekick drop pressres left calm rest roam longshot|Walks, looks, then drops into the space nobody guards. He dribbles at the centre, and plays the wall pass or finishes low with his left.
+Xavi|tempo shortpass through vision pressres calm roam|Looks over both shoulders, receives, turns and passes, then offers himself again.
+Andrés Iniesta|dribbler pressres through shortpass calm carry vision|Slips between two opponents with the croqueta and releases the pass at the last moment.
+Sergio Busquets|calm shortpass reader tempo slow pressres through|Draws the presser in, then passes behind them with one touch.
+Dani Alves|overlap crosser pace onetwo press dribbler risk|Plays as an extra winger and combines with Messi.
+Gerard Piqué|longpass calm reader header stepout|Carries the ball out and passes through the first line.
+Carles Puyol|leader tackler header strong reader press|Defends every duel as if it were the last.
+Ronaldinho|dribbler trick cutin vision through freekick left right risk rest longshot|Starts on the left, invites the defender with a trick and plays the pass nobody expects.
+Samuel Eto'o|runs pace finisher press strong|Sprints behind the line and chases every lost ball.
+Deco|shortpass through press vision longshot tackler|Links with quick passes, and fouls cleverly to stop counters.
+Neymar|dribbler trick cutin through vision freekick drop risk onetwo|Comes inside from the left, draws two or three defenders and releases the free player.
+Luis Suárez (Uruguayan footballer)|finisher runs press holdup risk strong onetwo through|Fights defenders, turns quickly and shoots from any angle.
+Luis Suárez (Spanish footballer)|longpass vision switch tempo longshot calm|Turns defence into attack with one long pass.
+Ousmane Dembélé|dribbler twofoot pace press drop risk trick roam|Starts the press, drops between the lines and goes past defenders on either side.
+Khvicha Kvaratskhelia|dribbler cutin trick outside press longshot twofoot|Faces his full-back on the left and can go inside or outside with either foot.
+Désiré Doué|dribbler cutin trick twofoot strong roam|Rolls away from markers and drives at the box from the right or through the centre.
+Vitinha (footballer, born February 2000)|tempo shortpass pressres through carry calm roam|Asks for every ball and decides when the team speeds up.
+João Neves|press tackler late reader shortpass|Covers huge distances and arrives in the box late.
+Fabián Ruiz|shortpass left longshot strong late calm|Holds the left side so that Nuno Mendes can go.
+Achraf Hakimi|overlap pace runs crosser finisher late|Attacks the box like a striker from right-back.
+Nuno Mendes (footballer, born 2002)|overlap pace tackler left carry strong|Stops wingers one against one, then outruns them.
+Marquinhos|reader leader calm pace longpass|Reads the long ball early.
+Willian Pacho|pace strong tackler reader|Wins the races behind a high line.
+Gianluigi Donnarumma|strong calm|Uses his great reach to save close shots.
+Kylian Mbappé|pace runs finisher dribbler cutin rest|Waits on the left shoulder of the last defender, then is gone. Finishes low across goal.
+Bradley Barcola|pace dribbler runs outside|Attacks the space behind the full-back on the left.
+Lautaro Martínez|finisher press holdup strong drop header leader|Drops to combine, then attacks the near post.
+Marcus Thuram|pace holdup runs strong header|Runs the channels and holds the ball for the second striker.
+Nicolò Barella|press late runs carry onetwo tackler|Runs beyond the strikers from midfield.
+Hakan Çalhanoğlu|longpass switch freekick longshot tempo calm|Plays as a deep director and switches to the far wing-back.
+Henrikh Mkhitaryan|carry press through roam reader|Fills every empty space on the left.
+Federico Dimarco|crosser left longshot overlap volley switch|Delivers early left-footed balls to the far post.
+Denzel Dumfries|late header strong overlap pace|Arrives at the far post like a striker.
+Alessandro Bastoni|carry longpass left stepout crosser|Leaves the back three to join the attack on the left.
+Francesco Acerbi|strong header tackler reader|Marks the centre-forward tightly.
+Benjamin Pavard|stepout tackler crosser|Steps into midfield from the right of the three.
+Yann Sommer|calm shortpass|Helps to build with short passes.
+Diego Maradona|dribbler carry trick vision through freekick left pressres leader strong|Shields the ball with his body, turns and carries it through several players.
+Pelé|dribbler finisher onetwo header vision twofoot late strong runs|Uses opponents’ legs and teammates as walls, then finishes with either foot or his head.
+Coutinho (footballer, born 1943)|onetwo finisher shortpass calm|Plays endless one-twos with Pelé in tight spaces.
+Garrincha|dribbler outside trick wide crosser pace|Feints inside, goes outside, and does it again to the same man.
+Johan Cruyff|drop roam vision dribbler pace through leader trick onetwo late|Drops to midfield to see the game, then accelerates past the man who followed him.
+Johan Neeskens|press tackler late strong runs|Hunts the opponent’s playmaker and bursts into the box.
+Ruud Krol|overlap carry longpass reader|Attacks from left-back, and passes long with the inside of the foot.
+Johnny Rep|runs finisher press pace|Comes in from the right to finish.
+Piet Keizer|dribbler trick crosser left wide|Slows, waits and beats his man on the left.
+Arie Haan|longshot tackler press|Shoots from far out.
+Gerrie Mühren|shortpass tempo left calm|Keeps the ball moving, and even juggles it under pressure.
+Wim Suurbier|overlap pace press|Overlaps all match on the right.
+Barry Hulshoff|header strong tackler|Joins the attack from centre-back.
+Franz Beckenbauer|carry stepout vision onetwo calm reader leader through|Walks out of defence with his head up, and passes with the outside of his foot.
+Gerd Müller|poacher finisher onetwo strong|Turns in one step in the box and shoots before the defender reacts.
+Paul Breitner|longshot late leader strong shortpass carry|Drives forward from left-back, later from midfield.
+Uli Hoeneß|pace runs carry|Runs from midfield into the space behind.
+Karl-Heinz Rummenigge|dribbler pace finisher carry header|Runs at defenders from the right half-space.
+Sepp Maier|calm reader|Catches cleanly and starts attacks by hand.
+Alfredo Di Stéfano|drop roam vision leader finisher press tempo late onetwo carry|Starts the move in his own half and arrives to finish it.
+Ferenc Puskás|finisher left longshot vision onetwo slow volley|Pulls the ball back with his sole and shoots with a fierce left foot.
+Francisco Gento|pace outside wide crosser runs left|Outruns his marker on the left and crosses.
+Raymond Kopa|dribbler drop vision shortpass trick|Drops from centre-forward and dribbles to free others.
+Just Fontaine|finisher runs pace poacher|Finishes early, often with his first touch.
+Héctor Rial|onetwo vision shortpass late|Links Di Stéfano and Gento with quick passes.
+José Santamaría|strong tackler header reader|Stops attacks with strength and timing.
+Eusébio|pace longshot finisher carry strong dribbler freekick|Accelerates with the ball and shoots hard from distance.
+Mário Coluna|leader longshot strong carry longpass|Carries the team forward from midfield.
+José Águas|header finisher poacher leader|Times his headers perfectly.
+António Simões|left dribbler crosser wide shortpass|Gives width and calm on the left.
+José Torres (footballer, born 1938)|header holdup strong|Wins almost everything in the air.
+Armando Picchi|reader leader calm longpass|Sweeps behind four markers and rarely crosses halfway.
+Giacinto Facchetti|overlap strong pace late finisher header|A marking left-back who attacks like a winger.
+Tarcisio Burgnich|tackler strong reader|Follows his man everywhere.
+Sandro Mazzola|dribbler pace runs finisher|Sprints onto Suárez’s passes.
+Mario Corso|left freekick trick vision slow crosser|Waits on the left and bends the ball with his left foot.
+Jair da Costa|pace runs wide outside|Runs in behind on the right when the ball is won.
+Gianni Rivera|vision through shortpass calm rest trick|Needs one look and one pass.
+Cesare Maldini|reader calm leader|Reads the danger as a sweeper.
+Giovanni Trapattoni|tackler reader press|Marks the rival’s star.
+Pierino Prati|finisher pace longshot|Waits high, then finishes the counter.
+José Altafini|finisher poacher trick pace|Turns quickly in the box.
+Denis Law|finisher header poacher volley runs pace|Attacks crosses with sudden jumps and volleys.
+Bobby Charlton|longshot carry twofoot switch drop|Drives through midfield and shoots from distance with either foot.
+George Best|dribbler twofoot trick pace outside cutin finisher risk|Beats the same man twice and stays up under kicks.
+Duncan Edwards|strong tackler carry longshot leader longpass twofoot|Dominates both penalty areas.
+Jimmy Johnstone|dribbler trick outside wide risk|Twists past defenders in tiny spaces on the right.
+Tommy Gemmell|overlap longshot strong|Runs up from left-back and shoots hard.
+Bobby Murdoch|longpass longshot through strong|Dictates with passes off either side of midfield.
+Kenny Dalglish|holdup through vision finisher onetwo calm drop|Shields the ball with his back to goal and turns the pass around the corner.
+Graeme Souness|tackler leader through strong longshot tempo|Controls midfield with tackles and passes.
+Ian Rush|runs finisher press pace poacher|Presses defenders first, then runs behind them.
+Kevin Keegan|runs press roam header pace|Never stops moving, and drags his marker away.
+Alan Hansen|carry calm reader stepout|Strolls out of defence with the ball.
+Steven Gerrard|longshot late switch leader strong crosser carry|Bursts forward and hits the long pass or the long shot.
+Xabi Alonso|longpass switch tempo reader calm|Switches the play with long flat passes.
+Fernando Torres|runs pace finisher|Races into the channel between centre-back and full-back.
+Mohamed Salah|cutin runs pace finisher left press|Starts wide right, cuts inside and finishes with his left.
+Sadio Mané|runs pace press finisher cutin header|Attacks the box from the left at full speed.
+Roberto Firmino|drop press onetwo shortpass through roam|Leaves the centre empty so that Salah and Mané can run into it.
+Virgil van Dijk|reader strong header longpass calm leader|Delays attackers instead of diving in, and passes diagonally.
+Trent Alexander-Arnold|crosser switch longpass through freekick|Creates from right-back with crosses and long switches.
+Andrew Robertson|overlap crosser press left pace|Overlaps and crosses early from the left.
+Alisson Becker|calm longpass reader|Stays big against a runner and starts attacks.
+Michel Platini|vision through freekick late finisher longpass calm|Passes from deep and arrives late to finish.
+Zbigniew Boniek|pace runs carry|Sprints onto Platini’s long passes.
+Gaetano Scirea|reader calm carry stepout shortpass|Defends without fouls and joins the midfield.
+Marco Tardelli|press tackler late runs strong|Covers the whole field at speed.
+Claudio Gentile|tackler strong|Sticks to his opponent, often with force.
+Antonio Cabrini|overlap crosser header late|Arrives in the box from left-back.
+Roberto Bettega|header finisher holdup late|Heads and links from the left.
+Dino Zoff|calm reader leader|Positions himself well and avoids risk.
+Alessandro Del Piero|cutin freekick finisher trick through|Comes in from the left and curls it to the far corner.
+Zinedine Zidane|pressres vision through trick roam calm volley twofoot|Turns away with the roulette and slows the game around him.
+Edgar Davids|press tackler carry strong pace|Bites into every duel in midfield.
+Pavel Nedvěd|press carry longshot twofoot late runs|Runs in from the left and shoots with either foot.
+Gianluigi Buffon|reader calm leader|Reads shots early and organises the defence.
+Andrea Pirlo|longpass tempo freekick through vision calm slow switch|Floats passes over the defence from deep.
+Gennaro Gattuso|press tackler strong|Protects Pirlo by chasing everything.
+Clarence Seedorf|strong longshot shortpass roam pressres twofoot|Shields the ball and plays it with either foot.
+Kaká|carry pace finisher runs through|Carries the ball long distances at high speed through the centre.
+Andriy Shevchenko|finisher pace runs twofoot header|Attacks from the left channel and finishes early.
+Paolo Maldini|reader tackler calm overlap leader twofoot|Takes positions so good that he rarely needs a tackle.
+Alessandro Nesta|reader tackler pace calm|Times sliding tackles perfectly.
+Franco Baresi|reader leader stepout carry tackler longpass|Steps up to call the offside line, and comes out with the ball.
+Cafu|overlap pace crosser press|Runs the whole right side all match.
+Marco van Basten|finisher volley header holdup calm twofoot|Finishes in every way, and links with one touch.
+Ruud Gullit|strong carry header roam pace vision|Uses power and pace anywhere in attack.
+Frank Rijkaard|reader late strong shortpass tackler|Protects the defence and arrives in the box.
+Roberto Donadoni|dribbler carry press crosser|Dribbles to take the pressure off.
+Carlo Ancelotti|tempo shortpass tackler reader|Gives balance with simple passes.
+Marcel Desailly|strong tackler press header|Wins the centre of midfield with power.
+Dejan Savićević|dribbler trick cutin left finisher rest|Can vanish for an hour, then decide the match with one dribble.
+Zlatan Ibrahimović|holdup strong trick finisher longshot drop volley|Holds off defenders and finishes from impossible positions.
+Ronald Koeman|longpass freekick longshot slow calm|Passes 50 metres from centre-back and shoots free kicks hard.
+Pep Guardiola|tempo shortpass through switch calm slow|Passes with one touch before the press arrives.
+Michael Laudrup|dribbler through vision calm trick drop|Looks one way and passes the other.
+Hristo Stoichkov|pace left finisher runs risk longshot|Runs diagonally from the left and shoots hard.
+Romário|poacher finisher trick dribbler rest pace|Stands still, then wins the race over five metres.
+Luís Figo|dribbler outside crosser wide trick strong|Beats the full-back with a stepover and crosses.
+Rivaldo|left longshot finisher dribbler volley cutin freekick|Drifts inside from the left and shoots with his left foot.
+Ronaldo (Brazilian footballer)|pace dribbler finisher trick runs rest|Runs at the goalkeeper with stepovers and rolls it in.
+Raúl (footballer)|reader finisher roam onetwo press late calm|Finds the free space and chips the goalkeeper.
+Roberto Carlos|overlap pace longshot freekick left crosser|Flies forward on the left and shoots with enormous power.
+Iker Casillas|reader calm|Saves one-on-one chances with quick reactions.
+Claude Makélélé|tackler reader shortpass press|Wins it and gives it to the nearest playmaker.
+Fernando Redondo|pressres shortpass left tempo calm trick|Protects the ball with his body and turns past pressure.
+Fernando Hierro|longpass leader header freekick tackler|Passes long from the back.
+Cristiano Ronaldo|finisher runs header longshot pace cutin freekick|Starts on the left, shoots often and attacks crosses in the air.
+Karim Benzema|drop onetwo finisher through holdup shortpass calm twofoot|Drops to combine and opens space for the winger.
+Luka Modrić|pressres vision through press tempo roam longpass carry|Turns out of pressure, and passes with the outside of his right foot.
+Toni Kroos|tempo switch longpass shortpass calm crosser|Drops to the left and changes the side with perfect passes.
+Casemiro|tackler strong header longpass reader late|Cleans up in front of the defence.
+Sergio Ramos|header leader tackler longpass risk|Attacks set pieces and takes risks to win the ball.
+Marcelo (footballer, born 1988)|overlap dribbler trick crosser left onetwo risk|Plays like a midfielder from left-back.
+Dani Carvajal|overlap crosser press tackler late|Gives width on the right and never avoids a duel.
+Gareth Bale|pace longshot crosser left runs header|Runs past everybody with long strides.
+Vinícius Júnior|dribbler pace outside wide runs risk|Takes on the full-back again and again on the left.
+Rodrygo|dribbler cutin finisher late roam twofoot|Appears in the box at the right moment.
+Jude Bellingham|late strong carry finisher press leader|Arrives in the box behind the strikers.
+Federico Valverde|pace longshot press carry strong|Runs the right side in both directions.
+Ángel Di María|dribbler left through carry press crosser|Runs from midfield with quick touches of his left foot.
+Mesut Özil|through vision left shortpass roam rest|Finds the last pass with little effort.
+Hugo Sánchez|volley poacher finisher header|Finishes with one touch.
+Emilio Butragueño|trick dribbler calm finisher onetwo|Stops inside the box, and the defender falls for it.
+Míchel (footballer, born 1963)|crosser switch freekick|Crosses early and hard from the right.
+Jürgen Kohler|tackler strong reader|Wins duels man against man.
+Matthias Sammer|stepout leader reader carry press late|Leads from sweeper and joins the attack.
+Andreas Möller|carry pace through longshot|Runs with the ball in counters.
+Lothar Matthäus|carry longshot late strong leader switch press twofoot|Drives through midfield and shoots.
+Oliver Kahn|reader leader strong|Dominates his goal with reactions and will.
+Stefan Effenberg|longpass leader strong tempo through|Commands the midfield and its rhythm.
+Philipp Lahm|overlap shortpass reader calm cutin press twofoot|Almost never loses the ball, on either side or in midfield.
+Arjen Robben|cutin dribbler finisher left pace longshot|Cuts inside from the right and shoots with the left. Everyone knows it, and it still works.
+Franck Ribéry|dribbler cutin crosser press trick pace|Beats his man from the left and sets up others.
+Thomas Müller|late roam press runs finisher reader onetwo|Finds the space that nobody has seen, and arrives there alone.
+Bastian Schweinsteiger|tempo shortpass strong leader press longpass|Links defence and attack in both directions.
+Manuel Neuer|reader calm shortpass longpass risk|Plays as an eleventh outfield player behind a high line.
+David Alaba|overlap left longpass freekick carry|Passes and overlaps from the left.
+Joshua Kimmich|switch crosser tempo press longpass|Always looks for the forward pass.
+Thiago Alcântara|pressres shortpass through trick tempo tackler|Breaks the press with feints and passes off the outside of the foot.
+Harry Kane|drop finisher longpass through holdup longshot switch|Drops into midfield, passes long and still scores.
+Jamal Musiala|dribbler pressres cutin trick roam|Dribbles in crowds with small, fast touches.
+Michael Olise|cutin left crosser through dribbler freekick|Comes inside from the right with a very soft left foot.
+Luis Díaz (footballer, born 1997)|dribbler press pace cutin runs|Presses and attacks from the left without rest.
+Jari Litmanen|vision through late finisher shortpass drop onetwo|Appears between the lines and finishes calmly.
+Marc Overmars|pace outside wide runs|Kicks it past the full-back and wins the race.
+Finidi George|pace wide crosser dribbler|Holds the width on the right.
+Edwin van der Sar|shortpass calm reader|Starts the play with both feet.
+Frank Rijkaard|reader late strong shortpass tackler|Protects the defence and arrives in the box.
+Danny Blind|reader calm leader shortpass|Organises from the back.
+Frank de Boer|longpass left reader calm|Opens the play with long left-footed passes.
+Patrick Kluivert|holdup header finisher onetwo|Links with one touch and heads well.
+Frank Lampard|late longshot finisher leader strong|Times his run from midfield for the cut-back.
+Didier Drogba|holdup strong header finisher freekick|Wins duels with his back to goal and turns to shoot.
+John Terry|leader header tackler longpass reader|Blocks shots and wins headers.
+Petr Čech|calm reader|Commands the box.
+Eden Hazard|dribbler pressres strong left cutin trick|Draws fouls by turning with a low centre of gravity.
+N'Golo Kanté|press tackler reader carry|Seems to be in two places, and wins the ball without fouls.
+Thierry Henry|pace cutin finisher dribbler runs calm|Starts on the left, cuts inside and places it in the far corner.
+Dennis Bergkamp|through vision onetwo drop calm trick|Kills the ball with one touch and passes into the space behind.
+Patrick Vieira|strong tackler carry leader late press|Wins the ball with long legs and strides forward.
+Robert Pires|cutin finisher onetwo late|Drifts inside from the left to finish.
+Cesc Fàbregas|through vision shortpass late longpass|Passes first time behind the defence.
+Bukayo Saka|dribbler cutin left crosser press strong|Goes inside to shoot or outside to cross from the right.
+Martin Ødegaard|through press left pressres shortpass vision|Leads the press and threads passes from the right half-space.
+Declan Rice|carry tackler freekick strong press crosser|Carries the ball from midfield and delivers set pieces.
+William Saliba|pace reader calm strong|Defends large spaces without panic.
+Gabriel Magalhães|header strong tackler left|Attacks corners with power.
+Kai Havertz|late header press holdup drop|Arrives late in the box as a forward.
+Jamie Vardy|runs pace press finisher|Runs the moment the ball is won.
+Riyad Mahrez|cutin left trick dribbler finisher|Stops the ball dead, feints and curls with his left.
+Kevin De Bruyne|crosser through vision longpass longshot late twofoot|Runs into the right channel and crosses low and early.
+David Silva|through shortpass pressres left roam vision|Receives between the lines and turns in one touch.
+Erling Haaland|finisher runs strong pace poacher left header|Touches the ball rarely and finishes at once.
+Rodri (footballer, born 1996)|tempo reader shortpass longshot strong calm tackler|Controls where the match is played.
+Bernardo Silva|pressres press dribbler left shortpass roam|Keeps the ball under any pressure, and runs the most.
+İlkay Gündoğan|late shortpass tempo calm reader|Arrives in the box unseen.
+John Stones|stepout calm shortpass carry|Moves from defence into midfield.
+Jack Grealish|dribbler calm wide shortpass|Holds the ball wide to slow the game.
+Rúben Dias|leader tackler strong reader|Organises the line and blocks.
+Ederson (footballer, born 1993)|longpass calm shortpass risk|Passes like a midfielder from goal.
+Phil Foden|cutin left finisher pressres roam press|Receives on the half-turn and shoots.
+Sergio Agüero|finisher strong pace poacher|Shoots quickly with little backlift.
+Yaya Touré|carry strong longshot shortpass|Runs through midfield with long strides.
+Vincent Kompany|leader tackler strong stepout|Steps out early to win the ball.
+Ryan Giggs|dribbler pace left outside crosser|Runs at defenders with the ball close to his left foot.
+David Beckham|crosser longpass freekick switch press|Bends crosses early without beating his man.
+Roy Keane|leader tackler press late shortpass strong|Drives the team with tackles and simple passes.
+Paul Scholes|switch longshot tempo shortpass late|Passes long and short at the right speed, and shoots from the edge of the box.
+Peter Schmeichel|strong leader longpass|Spreads himself wide, and starts counters with long throws.
+Jaap Stam|strong tackler pace|Wins physical duels.
+Eric Cantona|vision drop trick finisher leader calm holdup|Connects the attack from behind the striker.
+Wayne Rooney|press strong drop longshot switch finisher roam|Works everywhere and links the play.
+Carlos Tevez|press strong carry finisher drop|Fights for each ball and runs at defenders.
+Rio Ferdinand|calm reader pace carry longpass|Brings the ball out of defence.
+Nemanja Vidić|header tackler strong|Throws himself at every ball.
+Michael Carrick|longpass tempo reader calm|Passes through the lines.
+Ruud van Nistelrooy|poacher finisher holdup|Lives in the box.
+Jürgen Klinsmann|runs finisher header pace|Runs the channels all match.
+Stéphane Chapuisat|left dribbler finisher holdup|Moves from the left to the centre.
+Marco Reus|runs finisher late onetwo pace|Runs from midfield into space.
+Mats Hummels|longpass stepout reader calm|Steps out of defence and passes with the outside of his foot.
+Diego Milito|finisher runs calm holdup|Needs one chance and one feint.
+Wesley Sneijder|through longshot twofoot freekick switch vision|Finds the quick forward pass with either foot.
+Javier Zanetti|carry strong reader press overlap|Carries the ball out of trouble on the right.
+Maicon (footballer, born 1981)|overlap strong longshot pace|Charges forward from right-back.
+Lúcio|carry strong tackler|Runs out of defence with the ball.
+Walter Samuel|tackler strong header|Marks hard.
+Esteban Cambiasso|reader left shortpass late|Is always in the right place.
+Juan Román Riquelme|vision through pressres slow calm freekick longpass rest|Puts his foot on the ball, waits and passes when the run comes.
+Martín Palermo|header poacher holdup slow|Attacks every cross.
+Zico|freekick through finisher late vision onetwo|Passes and arrives to finish the same move.
+Júnior|overlap shortpass twofoot carry|Plays as a midfielder from left-back.
+Tostão|onetwo vision left shortpass drop|Plays without the ball as well as with it.
+Ademir da Guia|tempo calm shortpass through slow|Slows the match to his own speed.
+Zito (footballer, born 1932)|leader tackler shortpass late|Commands the team from midfield.
+Gilmar|calm|Keeps calm between the posts.
+Ricardo Bochini|through dribbler vision onetwo|Plays the pass that leaves a forward alone.
+Roberto Perfumo|tackler reader calm|Defends with elegance.
+Enzo Francescoli|dribbler trick vision finisher calm|Glides past opponents.
+Hernán Crespo|finisher runs header poacher|Attacks the near post.
+Carlos Bilardo|reader tackler|Studies and disturbs the opponent.
+Juan Ramón Verón|dribbler left finisher header|Drifts in from the left.
+Alberto Spencer|header pace runs finisher|Outjumps and outruns defenders.
+Obdulio Varela|leader tackler strong tempo|Commands the match.
+Juan Alberto Schiaffino|vision calm through late reader|Plays with intelligence between attack and midfield.
+Alcides Ghiggia|pace outside dribbler wide|Runs at the full-back on the right.
+Adolfo Pedernera|drop vision through roam|Drops from centre-forward to organise.
+José Manuel Moreno|dribbler header strong finisher|Does everything in attack.
+Ángel Labruna|finisher late left|Arrives in the box from the left.
+Valentino Mazzola|leader carry press finisher late|Is everywhere, and starts the storm.
+József Bozsik|vision longpass tempo slow shortpass|Passes the team forward.
+Sándor Kocsis|header finisher poacher|Heads better than most can shoot.
+Zoltán Czibor|dribbler left pace roam|Leaves his wing and appears everywhere.
+László Kubala|strong dribbler freekick trick pressres|Shields the ball and bends free kicks.
+Matthias Sindelar|drop dribbler trick vision calm|Slips away from his marker with feints.
+Cliff Bastin|cutin finisher calm left|Comes inside from the left to score.
+Alex James|longpass vision trick calm|Starts the counter with a long pass from deep.
+Ricardo Zamora|leader calm|Commands the goal.
+Gianpiero Combi|calm|Gives safety.
+Luis Monti|tackler strong longpass|Blocks the centre and passes long.
+Raimundo Orsi|dribbler left crosser wide|Beats his man on the left.
+Fritz Szepan|vision tempo shortpass slow|Leads the short passing game.
+Ernst Kuzorra|dribbler finisher onetwo|Combines with Szepan.
+Franz Binder|longshot strong finisher|Shoots with great power.
+Günter Netzer|longpass vision longshot carry freekick|Strides forward and passes long.
+Berti Vogts|tackler press reader|Follows his opponent like a shadow.
+Allan Simonsen|dribbler pace runs finisher|Darts between big defenders.
+Rainer Bonhof|longshot freekick strong|Shoots extremely hard.
+Jupp Heynckes|finisher runs strong|Finishes from the left.
+Oleg Blokhin|pace left runs dribbler finisher|Outruns defenders on the left.
+Igor Belanov|pace longshot runs|Sprints and shoots early.
+Serhii Rebrov|finisher onetwo runs|Combines with Shevchenko.
+Zbigniew Boniek|pace runs carry|Sprints onto Platini’s long passes.
+Paulo Roberto Falcão|tempo carry vision late calm|Runs the midfield with his head up.
+Bruno Conti|dribbler left crosser trick wide|Dribbles on the wing and crosses with his left.
+Gheorghe Hagi|left longshot vision dribbler freekick through risk|Drops, turns and shoots or passes with his left from anywhere.
+Miodrag Belodedici|reader calm carry shortpass|Anticipates, then brings the ball out.
+Marius Lăcătuș|pace strong dribbler longshot|Runs with power on the right.
+Robert Prosinečki|dribbler through vision pressres freekick|Keeps the ball in crowds and passes.
+Darko Pančev|poacher finisher|Waits for one touch in the box.
+Dragan Džajić|dribbler left crosser freekick wide|Beats his man on the left and crosses perfectly.
+Chris Waddle|dribbler left trick crosser rest|Drops his shoulder and leaves the defender.
+Jean-Pierre Papin|volley finisher runs|Volleys the ball from any angle.
+Abedi Pele|dribbler left through trick|Dribbles through the centre.
+Basile Boli|header strong tackler|Attacks set pieces.
+Didier Deschamps|tackler shortpass leader press reader|Carries the water for the others.
+Gianluca Vialli|runs strong press finisher volley|Runs and fights for the team.
+Roberto Mancini|vision through onetwo volley trick|Plays the pass or the backheel for Vialli.
+Paulo Futre|dribbler left pace risk|Runs at the whole defence.
+Rabah Madjer|trick dribbler finisher|Invents, as with his backheel in 1987.
+Radamel Falcao|header finisher runs poacher|Attacks crosses with perfect timing.
+Hulk (footballer)|strong longshot left cutin pace|Cuts inside from the right and shoots hard.
+Antoine Griezmann|drop onetwo press finisher left through roam|Links defence and attack between the lines.
+Diego Godín|header reader leader tackler|Defends the box and scores at corners.
+Jan Oblak|calm reader|Makes difficult saves look simple.
+Julián Alvarez|press finisher drop runs longshot|Presses all match and finishes early.
+John Robertson (footballer, born 1953)|crosser twofoot slow trick wide|Stands still, shifts the ball and crosses with either foot.
+Peter Shilton|calm reader leader|Trains and plays for perfect positions.
+Trevor Francis|pace runs finisher|Sprints to the far post.
+Willem van Hanegem|left longpass vision slow strong freekick|Bends passes with the outside of his left foot.
+Coen Moulijn|dribbler left outside wide|Wins one-against-ones on the left.
+Ove Kindvall|runs pace finisher|Runs behind the defence.
+Rob Rensenbrink|dribbler left calm trick|Glides past opponents.
+Morten Olsen|stepout reader shortpass calm|Steps up from sweeper.
+Enzo Scifo|vision through longshot|Conducts the attack.
+Kazimierz Deyna|freekick vision longshot calm|Bends passes and shots with the outside of his foot.
+Josef Masopust|dribbler carry vision tempo|Slaloms past opponents from midfield.
+Uwe Seeler|header volley finisher strong leader|Finishes crosses in every body position.
+Felix Magath|left tempo longshot vision|Directs with his left foot.
+Manfred Kaltz|crosser freekick overlap longpass|Curls crosses from the right.
+Horst Hrubesch|header strong holdup|Dominates in the air.
+Florian Wirtz|pressres through onetwo dribbler finisher roam vision|Asks for the ball between the lines and combines at speed.
+Granit Xhaka|tempo left longpass switch leader|Sets the rhythm with his left foot.
+Alejandro Grimaldo|left freekick crosser finisher cutin overlap|Comes inside from left wing-back to shoot.
+Jeremie Frimpong|pace outside runs late|Attacks as a winger from wing-back.
+Victor Osimhen|runs header pace strong press|Attacks every ball into the box.
+Stanislav Lobotka|pressres shortpass carry tempo|Turns away from pressure.
+Dries Mertens|drop trick finisher onetwo runs|Plays as a small, quick false nine.
+Lorenzo Insigne|cutin longshot through trick|Curls it from the left to the far post.
+José Callejón|runs late press|Runs behind the full-back from the right.
+Jorginho (footballer, born December 1991)|tempo shortpass calm|Passes with one or two touches.
+Kalidou Koulibaly|strong tackler carry pace|Wins duels and steps out.
+Giorgian de Arrascaeta|through finisher roam vision onetwo|Passes and arrives.
+Gabriel Barbosa|runs finisher left|Waits on the shoulder of the last defender.
+Mohamed Aboutrika|through finisher late calm vision|Arrives between the lines.

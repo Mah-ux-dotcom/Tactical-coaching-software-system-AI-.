@@ -1,0 +1,269 @@
+# Tactical identity by club and era. club|from|to|formation (* = closest to the line-up)|philosophy|patterns|idea|how they were hurt
+# The ideas are our reading of widely documented teams. A team with no row here gets the common style of its time and is labelled "thin evidence" in the game.
+# patterns: wing cutin overlap invert thirdman onetwo longball switch counter press offside man libero free rotate secondball setpiece playmaker f9 dribble laterun cross build tempo
+Real Madrid|1956|1960|3-2-5|fluid|free rotate counter dribble onetwo|Di Stéfano drops deep, goes everywhere and starts the move he later finishes. Gento gives raw speed on the left.|Large spaces opened behind the forwards when the ball was lost.
+Real Madrid|1962|1964|3-2-5|fluid|free counter dribble|The ageing stars still attack by combination around Di Stéfano and Puskás, with Gento stretching the field.|Younger teams ran past them in midfield.
+Real Madrid|1966|1968|4-3-3|wing|wing dribble counter tempo|The young yé-yé side swaps stars for running, with Amancio dribbling inside and Gento outside.|Full-backs were exposed when both wingers stayed up.
+Real Madrid|1973|1976|4-3-3|midblock|playmaker wing setpiece cross|A strong midfield feeds Santillana, one of the best headers of his time, from wide areas.|A slow midfield could be outrun.
+Real Madrid|1980|1981|4-3-3|midblock|wing dribble man cross|Hard marking behind two dribblers, Juanito and Cunningham, and Santillana in the air.|Few ideas through the middle against a compact team.
+Real Madrid|1987|1989|4-4-2|fluid|onetwo cross dribble rotate|La Quinta del Buitre plays quick combinations. Míchel crosses early and Hugo Sánchez finishes with one touch.|Pressing teams with a high line, above all Milan in 1989, shut their combinations down.
+Real Madrid|1998|1998|4-3-1-2|midblock|counter onetwo laterun|Redondo controls the tempo, Seedorf carries and Raúl and Mijatović look for gaps behind.|They gave up many chances across a long season.
+Real Madrid|2000|2000|3-5-2|midblock|counter overlap dribble|Three centre-backs free Roberto Carlos and Salgado, while Redondo escapes pressure and Raúl reads the space.|Space beside the three defenders.
+Real Madrid|2001|2003|4-2-3-1|fluid|free overlap onetwo dribble rotate|The Galácticos drift towards the ball and solve it with technique. Makélélé protects everyone.|Nobody covered the left side when Zidane came inside and Roberto Carlos ran forward.
+Real Madrid|2011|2013|4-2-3-1|direct|counter cutin switch press tempo|Mourinho’s team kills in transition: win it, find Özil or Alonso, and release Ronaldo and Di María.|A deep opponent took away the running space.
+Real Madrid|2014|2014|4-3-3|direct|counter cutin setpiece cross|Ancelotti’s BBC attack breaks at full speed, and Di María runs from midfield to link the lines.|Thin protection when both full-backs attacked.
+Real Madrid|2015|2015|4-4-2|positional|onetwo cross switch playmaker|Four playmakers in midfield keep the ball and feed Ronaldo and Benzema.|No natural ball-winner behind them.
+Real Madrid|2016|2018|4-3-1-2|midblock|cross overlap rotate playmaker switch counter|Kroos and Modrić control the rhythm, Marcelo and Carvajal arrive wide and Ronaldo lives in the box.|The space behind the attacking full-backs.
+Real Madrid|2021|2023|4-3-3|midblock|counter dribble switch playmaker|They suffer calmly, then Vinícius runs and Benzema connects. Modrić breaks pressure with the outside of his foot.|Teams that pressed for 90 minutes pinned them for long spells.
+Real Madrid|2024|2024|4-3-1-2|midblock|counter dribble laterun free|Bellingham arrives late from midfield while Vinícius and Rodrygo split the centre-backs.|No classic striker against a packed box.
+Real Madrid|1932|1932|2-3-5 (Pyramid)|direct|man longball|Built from the best defence in Spain: Zamora in goal behind Ciriaco and Quincoces.|Few details of their attacking patterns are documented.
+Reims|1956|1959|3-2-5|passmove|onetwo f9 playmaker rotate|Champagne football: short passes and movement. Kopa, and later Fontaine, finish flowing moves.|Little protection when physical teams broke through.
+Milan|1956|1958|3-2-5|passmove|playmaker laterun switch|Liedholm and Schiaffino slow the game down and pick the right pass.|They could be rushed by quicker teams.
+Milan|1963|1963|1-3-3-3 (libero)|catenaccio|libero man counter playmaker|Rocco’s man-marking and sweeper win the ball, and the young Rivera turns it into one decisive pass.|Once behind, they had to leave their shape.
+Milan|1969|1969|1-3-3-3 (libero)|catenaccio|libero man counter playmaker|Rivera supplies Prati, while Trapattoni and Rosato erase the opponent’s stars.|They offered little when asked to keep the ball.
+Milan|1989|1990|4-4-2|sacchi|press offside thirdman tempo overlap|Sacchi’s team moves as one block of 25 metres, presses together and springs the offside trap. Van Basten and Gullit finish.|One pass behind the high line, if the passer had time.
+Milan|1993|1995|4-4-2|midblock|offside man counter setpiece|Capello keeps Sacchi’s back line, protects it with Desailly or Rijkaard and wins by conceding almost nothing.|Few goals when the front players were tired or injured.
+Milan|2003|2007|4-3-2-1|passmove|playmaker overlap laterun switch onetwo|Pirlo directs the play from in front of the defence, protected by Gattuso. Seedorf and Kaká arrive between the lines.|Narrow. Wide overloads and high energy, as in Istanbul, hurt them.
+Milan|2023|2023|4-2-3-1|midblock|counter dribble overlap|Theo Hernandez and Leão break down the left at full speed.|Too much depended on that left side.
+Fiorentina|1957|1957|3-2-5|midblock|man wing dribble|A very hard defence and Julinho, one of the great dribbling right wingers.|They scored less away from home.
+Hibernian|1956|1956|3-2-2-3 (WM)|wing|wing cross dribble|What was left of the Famous Five attack: Gordon Smith dribbles, Reilly finishes.|Open at the back.
+Manchester United|1957|1958|3-2-2-3 (WM)|wing|wing laterun tempo cross|The Busby Babes attack with youth and courage. Edwards dominates the midfield in both directions.|Experienced teams punished their openness. Eight players died after the Munich air disaster in February 1958.
+Manchester United|1966|1969|4-3-3|fluid|free dribble laterun counter|Busby gives Best, Law and Charlton freedom, and Stiles and Crerand hold the team together.|Defending was often left to too few.
+Manchester United|1997|1999|4-4-2|wing|wing cross switch laterun counter|Beckham crosses from deep, Giggs runs at people, Keane drives the middle and everyone attacks late in matches.|Two central midfielders could be outnumbered.
+Manchester United|2002|2002|4-4-1-1|wing|cross playmaker onetwo|Scholes plays off van Nistelrooy, and Beckham supplies both.|Verón never quite fitted between Keane and Scholes.
+Manchester United|2007|2009|4-3-3|direct|counter rotate cutin dribble|Ronaldo, Rooney, Tevez and Giggs swap places without a fixed striker, then break in seconds.|Barcelona took the ball from their midfield in 2009.
+Manchester United|2011|2011|4-4-1-1|midblock|counter wing switch|Rooney links, Hernández runs behind and Giggs passes from the centre.|Two midfielders against Barcelona’s three or four.
+Barcelona|1952|1952|3-2-5|fluid|dribble onetwo wing|Kubala brings new technique, and the five forwards combine around him.|Detailed tactical records are limited.
+Barcelona|1960|1961|3-2-5|passmove|playmaker dribble onetwo|Suárez directs, Kubala shields and turns, Kocsis heads and Czibor dribbles.|They lost the 1961 final after hitting the posts several times.
+Barcelona|1975|1975|4-3-3|total|free press rotate f9|Michels and Cruyff bring the Ajax ideas. Cruyff drops, points and runs.|It depended heavily on Cruyff.
+Barcelona|1986|1986|4-4-2|gegen|press offside tempo|Venables introduces an English-style pressing 4-4-2 with Schuster’s passing.|In the final they could not open a deep defence in 120 minutes.
+Barcelona|1992|1994|3-4-3 diamond|positional|thirdman f9 build switch onetwo rotate|Cruyff’s Dream Team. Guardiola passes first time, Laudrup disguises the pass, Stoichkov runs and Koeman hits long.|Few pure defenders. Milan destroyed them in transition in 1994.
+Barcelona|1998|2002|4-3-3|positional|wing cutin dribble build onetwo|Van Gaal’s structure with Figo on one side and Rivaldo drifting in from the other.|A high line with slow cover.
+Barcelona|2006|2008|4-3-3|positional|cutin dribble build overlap press|Ronaldinho invents from the left, Eto’o runs and presses, and Deco connects.|Later in the cycle the pressing dropped.
+Barcelona|2009|2011|4-3-3 false nine|positional|f9 thirdman build press onetwo rotate|Guardiola’s team passes to move the opponent. Messi drops to make a fourth midfielder, Xavi and Iniesta find the free player, and the ball is won back in seconds.|Very deep blocks with fast counters, as Inter showed in 2010.
+Barcelona|2010|2010|4-3-3|positional|build thirdman press cutin overlap|The same positional game, but with Ibrahimović as a fixed striker in Messi’s space.|Inter closed the centre and accepted having no ball.
+Barcelona|2012|2013|4-3-3 false nine|tikitaka|f9 build onetwo thirdman|Even more of the ball, and even more Messi.|Less depth. Chelsea and Bayern punished them in transition and in the air.
+Barcelona|2015|2015|4-3-3|vertical|cutin dribble counter onetwo press switch|Luis Enrique lets Messi, Suárez and Neymar decide earlier. Rakitić covers Messi’s side.|Space behind the front three when the press was beaten.
+Barcelona|2019|2019|4-4-2|midblock|free dribble onetwo playmaker|Messi solves the match, and the others protect him.|Slow to recover. Liverpool’s intensity turned 3–0 into 3–4.
+Barcelona|2025|2025|4-2-3-1|gegen|press offside dribble cutin vertical switch tempo|Flick’s team holds an extremely high line and attacks at once. Yamal isolates his full-back, Pedri breaks lines and Raphinha runs behind.|Well-timed runs from deep against the line, as Inter showed over two matches.
+Atlético Madrid|1959|1959|3-2-5|wing|counter dribble wing|Peiró and Collar form the famous left wing, and Vavá finishes.|Detailed tactical records are limited.
+Atlético Madrid|1971|1974|4-4-2|midblock|man counter setpiece|Compact and hard to beat, with Luis’s free kicks and Gárate’s finishing.|They conceded seconds from the end of the 1974 final.
+Atlético Madrid|2014|2017|4-4-2|lowblock|secondball setpiece counter man press|Simeone’s two narrow lines of four leave no space inside. Set pieces and counters win matches.|Chasing a game with the ball was harder.
+Atlético Madrid|2026|2026|4-4-2|midblock|counter laterun secondball|Simeone’s later team defends in a compact block but keeps more creative players.|This season is recent, so our reading is less settled.
+Eintracht Frankfurt|1960|1960|3-2-5|wing|wing tempo cross|Fast, brave attacking that put twelve goals past Rangers in the semi-final.|Open defending cost them seven goals in the final.
+Rangers|1960|1960|3-2-2-3 (WM)|wing|wing playmaker cross|McMillan’s clever passing supplies two direct wingers.|Frankfurt ran through them.
+Rangers|1993|1993|4-4-2|direct|cross longball secondball|Hateley wins the ball in the air and McCoist finishes.|Limited control of the ball in midfield.
+Benfica|1961|1963|4-2-4|vertical|wing tempo laterun cross|Guttmann’s attack: Coluna drives, José Águas heads and, from 1961–62, Eusébio shoots from anywhere.|They would trade chances with anybody.
+Benfica|1965|1968|4-2-4|wing|dribble cross laterun|Eusébio’s power, Torres’s height and Simões on the left.|Tight man-marking on Eusébio slowed everything.
+Benfica|1972|1972|4-3-3|wing|wing laterun|Eusébio is older, and Nené and Jordão bring new legs.|Ajax controlled them.
+Benfica|1988|1990|4-4-2|midblock|man counter setpiece|Organised and patient, with Valdo’s passing from 1988–89.|They did not score in either final.
+Hamburger SV|1961|1961|3-2-5|wing|wing cross|Everything aims for Uwe Seeler, small but outstanding in the air.|Detailed tactical records are limited.
+Hamburger SV|1980|1980|4-3-3|wing|overlap cross laterun|Kaltz’s curling crosses find Hrubesch, and Keegan runs everywhere.|Forest defended the box and waited.
+Hamburger SV|1983|1983|4-4-2|gegen|press overlap cross playmaker tempo|Happel’s pressing team. Magath passes, Kaltz crosses and Hrubesch heads.|Large spaces if the first press was beaten.
+Tottenham Hotspur|1951|1951|3-2-2-3 (WM)|passmove|onetwo tempo thirdman|Arthur Rowe’s push and run: pass to feet, move at once, receive again.|It needed fitness, and the team aged together.
+Tottenham Hotspur|1961|1962|3-2-2-3 (WM)|passmove|onetwo playmaker laterun|Blanchflower leads with passes, Mackay with force, and White ghosts into space.|Open away from home in Europe.
+Tottenham Hotspur|2019|2019|4-2-3-1|midblock|press counter laterun|Pochettino’s team presses and attacks quickly through Eriksen, Son, Alli and Kane.|A tired squad with few changes.
+Dundee|1963|1963|3-2-2-3 (WM)|passmove|onetwo playmaker cross|Shankly’s brother Bob builds a passing side. Gilzean glances headers and Smith still guides play at 38.|Milan’s experience in the first leg.
+Inter Milan|1964|1967|1-3-3-3 (libero)|catenaccio|libero man counter overlap longball|Herrera’s Grande Inter: Picchi sweeps, each defender marks, Suárez launches the counter and Facchetti runs from left-back.|Celtic attacked without pause in 1967, with full-backs they could not mark.
+Inter Milan|1972|1972|1-4-3-2 (catenaccio type)|catenaccio|libero man counter|The older Grande Inter players still defend deep and look for Boninsegna.|Ajax moved their markers around until the spaces came.
+Inter Milan|1981|1981|1-4-3-2 (catenaccio type)|midblock|libero man counter|Beccalossi creates and Altobelli finishes in a classic Italian mix of zone and man-marking.|Few goals away from home.
+Inter Milan|1989|1989|3-5-2|midblock|libero man counter laterun|Trapattoni’s record team. Matthäus drives through midfield, and Serena scores in the air.|It rarely changed plan.
+Inter Milan|2003|2003|4-4-2|lowblock|counter longball|A cautious defence and quick passes to the forwards.|Too few players joined the attack.
+Inter Milan|2010|2010|4-2-3-1|lowblock|counter switch secondball man|Mourinho’s treble team closes the middle, Sneijder finds the pass and Milito finishes. Eto’o works as a wide defender.|It needed the first goal to shape the match.
+Inter Milan|2023|2023|3-5-2|midblock|build overlap switch cross onetwo|Inzaghi’s centre-backs start the play, and the wing-backs arrive at the far post.|High pressing on Inter’s back three.
+Inter Milan|2025|2025|3-5-2|midblock|build rotate overlap switch cross thirdman onetwo|Inzaghi’s most refined version. Bastoni steps forward, midfielders drop into his place and Dimarco and Dumfries attack the far side.|PSG’s pressing and speed tore them apart in the final.
+Partizan Belgrade|1966|1966|4-2-4|passmove|dribble onetwo|A home-grown young team, known as Partizan’s Babies, that liked the ball.|They faded late in the final after leading.
+Celtic|1967|1967|4-2-4|wing|overlap wing tempo cross dribble press|Stein’s Lisbon Lions never stop attacking. Johnstone dribbles, and Gemmell and Craig attack as full-backs.|They left a lot of space and trusted their energy.
+Celtic|1970|1970|4-2-4|wing|overlap wing dribble|The same attacking idea with Johnstone at its heart.|Feyenoord won the midfield in the final.
+Celtic|1972|1974|4-3-3|passmove|onetwo dribble laterun|Dalglish and a new generation join McNeill and Johnstone.|Hard man-marking and fouls on Johnstone.
+Feyenoord|1963|1963|3-2-5|wing|wing dribble|Moulijn dribbles on the left, and the others attack the cross.|Detailed tactical records are limited.
+Feyenoord|1970|1970|4-3-3|midblock|playmaker wing press cross|Happel’s 4-3-3 takes control of midfield through van Hanegem, with Moulijn wide and Kindvall behind.|Van Hanegem had little pace if the game became a race.
+Ajax|1969|1969|4-2-4|wing|dribble wing tempo|Michels’s young team already attacks with everyone, led by Cruyff.|Milan punished their open defence.
+Ajax|1971|1973|4-3-3|total|press offside rotate free overlap tempo|Total Football. Players swap places, hunt the ball together and squeeze the field with the offside line. Cruyff leads it.|A perfectly timed run through the high line.
+Ajax|1980|1980|4-3-3|wing|dribble wing|Tahamata and La Ling dribble wide, with Lerby and Arnesen driving from midfield.|Forest gave them little space.
+Ajax|1995|1996|3-4-3 diamond|positional|build switch thirdman wing press|Van Gaal’s team circulates until the winger is one against one. Litmanen arrives behind the striker.|Strong man-marking and physical duels, as Juventus showed in 1996.
+Ajax|1997|1997|4-3-3|positional|build wing thirdman|The structure remains, but several stars have left.|Less depth and less pace.
+Ajax|2019|2019|4-2-3-1|gegen|press build rotate f9 thirdman dribble|Ten Hag’s young team. De Jong carries out of pressure, Tadić drops and Ziyech passes behind.|Direct balls to a strong target, as Spurs found in the second leg.
+Juventus|1934|1934|2-3-2-3 (Metodo)|midblock|man playmaker wing|The Quinquennio team: a famous defence, Monti in the middle and Orsi wide.|Detailed tactical records are limited.
+Juventus|1968|1968|1-3-3-3 (libero)|catenaccio|libero man counter|Heriberto Herrera demands movement and work from everyone.|They lacked a great finisher.
+Juventus|1973|1973|1-4-3-2 (catenaccio type)|midblock|libero man counter|Capello directs, and Bettega and Anastasi lead the line.|Ajax scored early and kept the ball.
+Juventus|1978|1978|1-4-3-2 (catenaccio type)|midblock|man libero cross laterun press|Trapattoni’s strong, fast team. Tardelli runs, Causio dribbles and Bettega heads.|Extra time in Bruges.
+Juventus|1983|1985|1-4-3-2 (catenaccio type)|midblock|libero man counter playmaker laterun|Platini arrives from midfield as the best finisher, and Boniek sprints behind. Scirea and Cabrini start the play.|They were weaker against a team that did not come out.
+Juventus|1996|1999|4-3-1-2|gegen|press laterun playmaker counter tempo|Lippi’s team presses from the front with great strength, and later adds Zidane behind the forwards.|Energy faded at the end of long seasons.
+Juventus|2003|2003|4-4-2|midblock|counter laterun press|Nedvěd runs in from the left, Davids bites and Del Piero and Trezeguet finish.|Without the suspended Nedvěd the final had little spark.
+Juventus|2015|2015|4-3-1-2|midblock|press laterun playmaker secondball|Pirlo passes, Vidal and Pogba arrive, and Tevez and Morata press and finish.|Wide spaces beside the diamond.
+Juventus|2017|2017|4-2-3-1|midblock|counter switch build overlap|Allegri changes shape with the ball, with Mandžukić as a fighting left winger.|They tired in the second half of the final.
+CSKA Sofia|1982|1982|4-3-3|midblock|counter man|Organised, physical and dangerous at home.|Detailed tactical records are limited.
+Spartak Trnava|1969|1969|4-3-3|passmove|onetwo laterun tempo|Malatinský’s modern, mobile team, with Adamec finishing and Kuna linking.|Lost narrowly to Ajax.
+Legia Warsaw|1970|1970|4-3-3|passmove|playmaker counter dribble|Deyna bends passes and shots, and Gadocha runs on the left.|Feyenoord controlled the midfield.
+Leeds United|1970|1975|4-3-3|midblock|man press onetwo setpiece playmaker|Revie’s team is hard, drilled and clever. Bremner and Giles run the middle, and Lorimer shoots.|Fixture overload, and a reputation that followed them.
+Leeds United|2001|2001|4-4-2|gegen|press tempo cross laterun|O’Leary’s young team attacks with energy. Viduka holds the ball and Kewell drives from the left.|Experience at the highest level.
+Panathinaikos|1971|1971|4-3-3|midblock|counter playmaker setpiece|Puskás coaches, Domazos organises and Antoniadis scores.|Ajax’s speed in the final.
+Red Star Belgrade|1957|1957|3-2-5|passmove|dribble playmaker onetwo|Šekularac dribbles for joy and Mitić organises.|Fiorentina’s defence.
+Red Star Belgrade|1971|1971|4-3-3|wing|dribble cross wing|Džajić, one of Europe’s best left wingers, makes the chances.|They lost a three-goal lead away to Panathinaikos.
+Red Star Belgrade|1991|1992|1-3-3-3 (libero)|midblock|libero counter dribble switch free|Prosinečki and Savićević carry, Pančev finishes and Belodedici reads the danger. They counter at great speed.|In the 1991 final they chose to wait for penalties.
+Bayern Munich|1974|1976|1-3-3-3 (libero)|midblock|libero counter onetwo setpiece overlap|Beckenbauer walks out of defence, plays a one-two with Müller and the move is on. Maier and Schwarzenbeck guard the door.|They were often outplayed, but rarely beaten.
+Bayern Munich|1981|1982|1-3-3-3 (libero)|midblock|playmaker laterun cross libero|Breitner passes and Rummenigge runs at defenders.|They missed chances and were hit once by Villa.
+Bayern Munich|1987|1991|1-3-3-3 (libero)|midblock|libero laterun cross setpiece|Augenthaler strikes long passes from sweeper, and Matthäus (until 1988) drives from midfield.|Late goals decided the 1987 and 1991 ties against them.
+Bayern Munich|1995|1995|1-3-3-3 (libero)|midblock|libero man laterun|Trapattoni’s first team, often changed by injuries.|Ajax’s circulation pulled the markers apart.
+Bayern Munich|1999|2001|3-4-3|midblock|libero man setpiece counter cross|Hitzfeld’s strong team. Effenberg commands, Kahn saves and set pieces decide.|The last minutes in 1999.
+Bayern Munich|2010|2010|4-4-2|positional|cutin build switch cross|Van Gaal’s possession leads to Robben cutting in from the right.|Inter’s counters behind the high line.
+Bayern Munich|2012|2013|4-2-3-1|gegen|press cutin overlap cross tempo switch laterun|Robben and Ribéry cut inside, Lahm and Alaba go outside and Müller finds the space nobody sees.|In 2012 they missed too many chances. In 2013 there was very little wrong.
+Bayern Munich|2014|2016|4-3-3|positional|invert build press switch wing thirdman|Guardiola moves his full-backs into midfield, and the wingers wait one against one.|Fast counters through the centre after losing the ball.
+Bayern Munich|2018|2018|4-2-3-1|wing|wing cross playmaker|Heynckes returns to width, crosses and Lewandowski.|Individual mistakes in the semi-final.
+Bayern Munich|2020|2020|4-2-3-1|gegen|press offside overlap cross tempo laterun|Flick’s team presses with a very high line and five attackers arrive in the box. Kimmich and Thiago pass through the press.|Balls behind the line, which few teams managed to play.
+Bayern Munich|2024|2024|4-2-3-1|midblock|dribble counter laterun|Musiala and Sané dribble, and Kane drops, passes and finishes.|Gaps in front of the defence.
+Bayern Munich|2026|2026|4-2-3-1|gegen|press cutin tempo man rotate|Kompany’s team presses player to player high up. Olise cuts inside, and Kane links and scores.|Long balls into open one-against-one duels. Recent, so our reading is less settled.
+Saint-Étienne|1975|1976|4-3-3|wing|tempo dribble laterun cross|Herbin’s fit young team attacks in waves, with Rocheteau dribbling on the right.|They hit the bar twice in the 1976 final and had no second plan.
+PSV Eindhoven|1976|1978|4-3-3|wing|wing cross laterun|The van de Kerkhof twins run, and van der Kuijlen shoots from distance.|Detailed tactical records are limited.
+PSV Eindhoven|1988|1988|4-4-2|midblock|build setpiece man longball|Hiddink’s practical team. Koeman passes long and shoots from the back, and the block stays closed.|They won the cup without winning a match after the second round.
+PSV Eindhoven|2005|2005|4-3-3|midblock|laterun press tempo|Park and Cocu arrive from midfield in Hiddink’s well-drilled team.|A single away goal by Milan.
+Liverpool|1965|1965|3-2-2-3 (WM)|passmove|press tempo cross wing|Shankly’s team plays simple passes at a relentless pace.|European know-how away from home.
+Liverpool|1977|1981|4-4-2|passmove|onetwo tempo build laterun offside|Pass and move. Defenders start the play patiently, and Keegan, later Dalglish, connects everyone.|There were few flaws. Very physical teams could upset the rhythm.
+Liverpool|1984|1985|4-4-2|passmove|onetwo press tempo counter|Souness controls and bites, Dalglish passes and Rush starts the pressing and finishes.|After Souness left in 1984, control in midfield fell.
+Liverpool|2005|2008|4-2-3-1|midblock|press counter longball switch setpiece|Benítez’s compact zones, Alonso’s long passing and Gerrard bursting forward. Torres adds speed from 2007.|Limited creativity against deep teams.
+Liverpool|2018|2020|4-3-3|gegen|press overlap switch counter tempo cutin build|Klopp’s counter-press is the playmaker. Salah and Mané attack the space that Firmino leaves, and the full-backs create.|Space behind Alexander-Arnold and Robertson.
+Liverpool|2022|2022|4-3-3|gegen|press offside overlap switch cutin build|More control than before through Thiago, with the same press and a very high line.|One timed run behind, as in the final.
+Dynamo Kyiv|1977|1977|4-4-2|gegen|press tempo counter wing|Lobanovskyi’s scientific pressing and the speed of Blokhin.|It demanded extreme fitness.
+Dynamo Kyiv|1987|1987|4-4-2|gegen|press tempo rotate counter|Lobanovskyi’s universal players rotate by rehearsed patterns. Zavarov links, and Belanov and Blokhin run.|Porto disturbed their rhythm.
+Dynamo Kyiv|1999|1999|4-4-2|gegen|press counter tempo onetwo|Lobanovskyi’s last great team lives from the Shevchenko–Rebrov partnership.|A short bench, and errors when leading.
+Borussia Mönchengladbach|1977|1978|1-3-3-3 (libero)|direct|counter tempo man dribble|The Foals break at speed. Vogts marks, Bonhof shoots and Simonsen darts.|Keegan pulled Vogts around in the 1977 final.
+Club Brugge|1978|1978|4-4-2|midblock|offside press|Happel uses a hard offside trap and a disciplined block.|Little attacking threat with key players missing.
+Nottingham Forest|1979|1980|4-4-2|midblock|counter wing cross build|Clough keeps it simple: a strong spine, the ball on the ground and Robertson beating his full-back.|They could be dominated for long spells, and did not mind.
+Malmö FF|1979|1979|4-4-2|lowblock|offside counter|Houghton’s zonal English-style block with a coordinated line.|They created little.
+Köln|1979|1979|4-3-3|wing|playmaker cross laterun|Schuster’s passing and Dieter Müller’s finishing in an open attacking side.|They drew 3–3 away in the semi-final, then lost at home.
+Aston Villa|1982|1982|4-4-2|direct|counter cross wing tempo|Morley runs wide, Cowans passes and Withe finishes. The team hardly ever changes.|They spent long spells under pressure.
+Anderlecht|1976|1976|4-3-3|passmove|dribble wing onetwo|Rensenbrink glides on the left, and Haan shoots from deep.|They were vulnerable when rushed.
+Anderlecht|1982|1986|1-3-3-3 (libero)|passmove|libero offside onetwo playmaker|Olsen steps out as sweeper, and Scifo or Lozano conducts.|Physical, direct opponents.
+Real Sociedad|1983|1983|4-3-3|midblock|counter setpiece wing|A Basque team with Arconada’s saves, Zamora’s passing and López Ufarte’s left foot.|Few chances away from home.
+Widzew Łódź|1983|1983|4-4-2|direct|counter tempo|Strong character and Smolarek’s runs. They knocked out Liverpool.|Platini’s Juventus in Turin.
+Dundee United|1984|1984|4-4-2|midblock|build counter press|McLean’s compact team. Narey and Hegarty start the play, and Sturrock runs the channels.|The atmosphere and early goals in Rome.
+Roma|1984|1984|4-3-1-2|passmove|build playmaker thirdman|Liedholm’s zone. Falcão and Cerezo circulate, Di Bartolomei passes from deep and Conti dribbles.|They were cautious in their own stadium in the final.
+Roma|2018|2018|4-3-3|vertical|press longball counter setpiece|Di Francesco’s high line and direct passes to Džeko.|The space behind the line in Liverpool.
+Bordeaux|1985|1985|4-4-2|passmove|onetwo playmaker counter|Giresse and Tigana combine, and Chalana and Lacombe finish.|Juventus’s experience in the first leg.
+Steaua București|1986|1989|1-3-3-3 (libero)|midblock|libero onetwo build counter rotate|Patient short passing from Belodedici forward, and, from 1987, Hagi’s left foot.|Milan’s press in 1989 never let them start.
+Porto|1987|1987|4-4-2|midblock|counter dribble onetwo|Artur Jorge’s team waits, then Madjer and Futre dribble through.|They could be pinned back early.
+Porto|2003|2004|4-3-1-2|midblock|press playmaker counter man setpiece|Mourinho’s well-prepared team presses, rests with the ball and gives Deco the last pass.|Little width without the full-backs.
+Porto|2011|2011|4-3-3|vertical|press cutin counter tempo|Villas-Boas’s high-pressing team, with Hulk’s power and Falcao’s headers.|Space behind the full-backs.
+Marseille|1990|1991|3-4-3|wing|dribble cross counter free|Waddle dribbles, Papin volleys and Pelé (Abedi) links.|They froze in the 1991 final.
+Marseille|1993|1993|3-5-2|midblock|man setpiece counter|A powerful, athletic team with Desailly and Boli behind Abedi Pelé, Bokšić and Völler.|The club was later stripped of the 1993 French title after a domestic match-fixing case. The European title stands.
+Sampdoria|1992|1992|1-4-3-2 (catenaccio type)|midblock|counter onetwo cross libero|Mancini passes and Vialli runs. Cerezo and Lombardo carry the ball forward.|They missed their chances in the final.
+Borussia Dortmund|1964|1964|3-2-5|wing|wing cross laterun|Emmerich and Wosab attack wide with a strong shot.|Inter’s defence.
+Borussia Dortmund|1997|1998|5-3-2|midblock|libero counter setpiece man laterun|Sammer leads from sweeper, Lambert shadows Zidane and Möller finds the pass.|Injuries to Sammer changed the team.
+Borussia Dortmund|2013|2013|4-2-3-1|gegen|press counter tempo laterun|Klopp’s runners win the ball and are in the box within seconds. Gündoğan passes, and Reus and Lewandowski finish.|Tired legs after an hour of pressing.
+Borussia Dortmund|2024|2024|4-2-3-1|midblock|counter dribble cross|Terzić’s team defends its box bravely and breaks through Adeyemi and Sancho.|They missed chances in the final and paid for it.
+Paris Saint-Germain|1995|1995|4-4-2|midblock|counter dribble free|Weah and Ginola carry the ball alone over long distances.|Milan’s closed defence.
+Paris Saint-Germain|2020|2021|4-3-3|vertical|dribble free counter|Neymar drops to start the play, Mbappé runs and Di María passes.|The three forwards defended little.
+Paris Saint-Germain|2024|2024|4-3-3|positional|press build dribble rotate|Luis Enrique wants control and pressing. Mbappé starts from the left or the centre.|They hit the woodwork again and again against Dortmund.
+Paris Saint-Germain|2025|2026|4-3-3 false nine|gegen|press rotate f9 dribble build thirdman overlap tempo|Dembélé starts the press as a false nine, and nobody keeps a fixed place. Hakimi and Nuno Mendes arrive like forwards, and Vitinha sets the rhythm.|Direct balls into the space the full-backs leave.
+Monaco|1994|1994|4-4-2|passmove|counter playmaker|Wenger’s team: Scifo passes, Djorkaeff arrives and Klinsmann runs.|Milan gave them nothing.
+Monaco|1998|1998|4-4-2|vertical|counter dribble tempo|Tigana’s young team has Henry and Trezeguet in front of Benarbia.|Inexperience at the back.
+Monaco|2004|2004|4-3-3|vertical|counter wing cross tempo|Deschamps’s team attacks fast through Giuly and Rothen, for Morientes.|The final changed when Giuly was injured.
+Monaco|2017|2017|4-4-2|vertical|counter press tempo overlap laterun|Jardim’s young team explodes forward. Mbappé runs, Bernardo Silva invents and Mendy crosses.|Open defending against the best.
+Panathinaikos|1996|1996|4-4-2|midblock|counter dribble|Donis sprints, Borrelli creates and Warzycha finishes.|Litmanen and Ajax at home in Athens.
+Nantes|1996|1996|4-4-2|passmove|onetwo tempo thirdman rotate|Suaudeau’s jeu à la nantaise: one touch, constant movement and shared triggers.|Key players had been sold.
+Arsenal|1932|1934|3-2-2-3 (WM)|wmcounter|counter longball playmaker wing|Chapman’s WM: defend deep, find Alex James, and let Hulme and Bastin cut in to score.|Teams that pulled the centre-half out of the middle.
+Arsenal|1989|1989|4-4-2|midblock|offside longball setpiece|Graham’s back line steps up together and wins by the odd goal.|Limited variety with the ball.
+Arsenal|2004|2004|4-4-2|vertical|counter onetwo overlap tempo cutin|Wenger’s Invincibles. Vieira wins it, Bergkamp sees it, and Henry starts from the left and runs.|Few natural headers and crosses against a packed box.
+Arsenal|2006|2006|4-5-1|midblock|counter dribble|A young team defends in two lines and frees Henry.|They played most of the final with ten men.
+Arsenal|2009|2009|4-3-3|passmove|onetwo build tempo|Fàbregas’s passing among young technical players.|Counters, above all by Ronaldo.
+Arsenal|2025|2026|4-3-3|positional|setpiece build press switch man invert|Arteta’s team gives nothing away, attacks through Saka and Ødegaard, and scores from rehearsed corners.|Creating chances in open play against deep blocks.
+Valencia|2000|2001|4-4-2|lowblock|counter press laterun|Cúper’s compact block and explosive counters through Mendieta and Kily González, with Claudio López in 2000.|Finals: nerves and a strong opponent.
+Bayer Leverkusen|2002|2002|4-4-1-1|vertical|overlap laterun tempo dribble|Toppmöller’s team flows forward. Ballack arrives late and Lúcio runs from the back.|A very long season left them with three second places.
+Bayer Leverkusen|2024|2024|3-4-2-1|positional|build onetwo overlap rotate press laterun|Alonso’s team waits for the gap, then Wirtz combines and Grimaldo and Frimpong finish as wing-backs.|Man-to-man pressing, as in the lost Europa League final.
+Chelsea|2004|2004|4-4-2|midblock|counter laterun|Ranieri’s strong midfield, with Lampard arriving.|Changes during the semi-final in Monaco broke the balance.
+Chelsea|2005|2009|4-3-3|midblock|counter laterun longball setpiece secondball|Mourinho’s model: Makélélé protects, Lampard arrives and Drogba holds off centre-backs.|Less invention against deep teams.
+Chelsea|2012|2012|4-2-3-1|lowblock|longball setpiece counter|Di Matteo’s team defends its box with everyone and gives Drogba the one chance.|They lived under constant pressure.
+Chelsea|2014|2014|4-2-3-1|lowblock|counter dribble|Hazard carries the ball out of a cautious team.|No plan when they had to score at home.
+Chelsea|2021|2021|3-4-2-1|midblock|press counter build man|Tuchel’s back three hardly allows a shot. Kanté is everywhere, and Werner opens space.|Finishing.
+Deportivo La Coruña|2004|2004|4-2-3-1|passmove|playmaker wing onetwo|Valerón floats passes behind Mauro Silva’s protection.|Porto’s discipline in the second leg.
+Villarreal|2006|2006|4-3-1-2|passmove|playmaker onetwo|Riquelme sets the tempo, and everyone plays around him.|Slow when he was marked out.
+Villarreal|2022|2022|4-4-2|lowblock|counter build man|Emery’s two lines of four invite pressure and play out of it.|Liverpool’s pressure in the first leg.
+Lyon|2010|2010|4-3-3|midblock|laterun counter|Lisandro fights, Pjanić passes and Lloris saves.|Robben from distance.
+Lyon|2020|2020|3-5-2|lowblock|counter man laterun|Garcia’s back five and quick breaks, with Aouar and Guimarães calm on the ball.|They missed the first big chances against Bayern.
+Schalke 04|1937|1937|2-3-2-3 (Metodo)|passmove|onetwo playmaker rotate|The Schalke spinning top (Kreisel): short, flat passes around Szepan and Kuzorra.|Detailed records are mixed with the propaganda of the time. Austrian and Hungarian teams used similar ideas.
+Schalke 04|2011|2011|4-4-2|midblock|counter onetwo|Raúl guides a young team with Farfán’s speed.|United’s midfield in the semi-final.
+Manchester City|2012|2012|4-4-2|midblock|playmaker dribble laterun|Silva finds pockets and Yaya Touré powers forward.|They stumbled in Europe.
+Manchester City|2016|2016|4-2-3-1|midblock|counter laterun playmaker|De Bruyne passes early for Agüero.|They created little in the semi-final.
+Manchester City|2018|2018|4-3-3|positional|invert build cutin thirdman press wing|Guardiola’s 100-point team. De Bruyne and Silva play between the lines, and Sané and Sterling finish at the far post.|A strong press and quick attack, as Liverpool showed.
+Manchester City|2021|2022|4-3-3 false nine|positional|f9 invert build thirdman press rotate|No fixed striker, endless passing and a full-back in midfield.|Few players in the box when the last pass came.
+Manchester City|2023|2023|3-2-4-1|positional|build invert press laterun setpiece|Stones steps into midfield beside Rodri, and De Bruyne supplies Haaland.|Long balls into the space behind Stones, though few teams managed it.
+RB Leipzig|2020|2020|4-2-3-1|vertical|press rotate build|Nagelsmann changes shape constantly to find the free player.|Paris pressed their first pass.
+Athletic Bilbao|1931|1931|2-3-5 (Pyramid)|passmove|onetwo wing tempo|Pentland teaches short passing instead of kick and rush. Gorostiza flies on the left.|Detailed tactical records are limited.
+Huddersfield Town|1926|1926|2-3-5 (Pyramid)|wmcounter|counter wing playmaker|The team Chapman built (he left in 1925) defends well, and Stephenson plays from deep.|Detailed tactical records are limited.
+Bologna|1937|1937|2-3-2-3 (Metodo)|passmove|onetwo wing|Árpád Weisz brings Danubian passing and careful training.|Detailed tactical records are limited.
+Austria Wien|1933|1933|2-3-5 (Pyramid)|passmove|f9 onetwo dribble rotate|Sindelar drops from centre-forward, and the Viennese short passing flows through him.|Strong, physical teams such as Italy’s.
+Austria Wien|1979|1979|4-4-2|passmove|playmaker onetwo|Prohaska directs a technical team, and Schachner runs.|Malmö’s organised block.
+Sparta Prague|1935|1935|2-3-2-3 (Metodo)|passmove|onetwo wing playmaker|Nejedlý and Braine combine in the tradition of the Prague little streets, short passing at speed.|Detailed tactical records are limited.
+Sparta Prague|1992|1992|3-5-2|midblock|counter laterun tempo|Hard-working, fast and brave at home, where they beat Barcelona.|They struggled away.
+Ferencváros|1928|1928|2-3-5 (Pyramid)|passmove|onetwo dribble|The Danubian short passing school at its first height.|Detailed tactical records are limited.
+River Plate|1941|1941|2-3-2-3 (Metodo)|fluid|rotate f9 onetwo free dribble|La Máquina: five forwards without fixed places. Pedernera drops, and Moreno and Labruna run through.|The famous five started together only a limited number of times.
+River Plate|1996|1996|4-3-1-2|fluid|dribble playmaker onetwo|Francescoli’s elegance, Ortega’s dribbles and Crespo’s goals.|They could be stretched away from home.
+River Plate|2018|2018|4-3-1-2|gegen|press laterun playmaker switch|Gallardo’s team presses bravely, and Quintero or Martínez decides.|Space behind a team that always looks forward.
+Rapid Wien|1941|1941|2-3-5 (Pyramid)|direct|tempo setpiece|Known for fighting late, the Rapid quarter of an hour, and for Binder’s shot.|The match was played under Nazi rule, and its history is still debated.
+Rapid Wien|1961|1961|3-2-5|passmove|onetwo playmaker|Hanappi could play anywhere and led the passing.|Detailed tactical records are limited.
+Torino|1948|1948|3-2-2-3 (WM)|wing|tempo laterun press free|The Grande Torino attacks in waves. Mazzola rolls up his sleeves, and fifteen minutes of storm follow.|Very few found one. The team died in the Superga air disaster in May 1949.
+Vasco da Gama|1948|1948|2-3-5 (Pyramid)|wing|dribble wing tempo|The Victory Express attacks with a fast, technical front five.|Detailed tactical records are limited.
+Peñarol|1949|1949|2-3-5 (Pyramid)|wing|counter dribble wing|Varela commands, Ghiggia runs and Schiaffino thinks. The same players shaped the 1950 World Cup.|Detailed tactical records are limited.
+Peñarol|1961|1961|4-2-4|direct|counter cross tempo|Spencer’s runs and headers, Joya wide and a hard defence.|Santos had more technique in 1962.
+Peñarol|1982|1982|4-3-3|lowblock|counter man secondball|Morena finishes, and the team competes for every ball.|They created few chances.
+Millonarios|1951|1951|2-3-5 (Pyramid)|fluid|free rotate onetwo dribble|Di Stéfano, Pedernera and Rossi play for show and control, scoring five and then dancing with the ball.|The league stood outside FIFA rules, so comparisons are difficult.
+Budapest Honvéd|1952|1952|3-2-3-2 (deep forward)|fluid|rotate onetwo tempo laterun|Sebes’s national team in club form. Puskás, Kocsis and Czibor change places, and Bozsik passes.|Defending counted less than scoring.
+Wolverhampton Wanderers|1954|1954|3-2-2-3 (WM)|direct|longball tempo wing press|Cullis wants the ball in the danger zone fast. Hancocks and Mullen receive early long passes.|Hungarian and Spanish technique later passed them by.
+Santos|1962|1963|4-2-4|fluid|onetwo dribble tempo free wing|Pelé and Coutinho play one-twos through crowded defences, and Pepe shoots from the left.|They let others score and simply scored more.
+Santos|2011|2011|4-3-1-2|fluid|dribble counter free|Neymar dribbles and Ganso slows the game to find him.|Barcelona took the ball away in the world final.
+Botafogo|1962|1962|4-2-4|wing|dribble wing playmaker cross|Garrincha beats the same man the same way again and again, and Didi passes around corners.|They relied on moments of genius.
+Independiente|1965|1965|4-3-3|lowblock|man counter longball|Giúdice’s strict defence, sharpened for cup nights.|Inter beat them twice at the same game.
+Independiente|1973|1973|4-3-3|passmove|onetwo playmaker counter|Bochini and Bertoni’s wall passes cut through teams that had just been tackled hard.|They preferred cups to long leagues.
+Racing Club|1967|1967|4-3-3|vertical|rotate laterun press|Pizzuti’s team attacks without fixed positions, and Cárdenas shoots from distance.|The matches with Celtic became battles.
+Estudiantes|1968|1968|4-3-3|midblock|offside setpiece man press counter|Zubeldía studies the rival. Rehearsed corners, an offside trap and hard fouls win cups, with Verón’s class.|Referees, and reputation. Their methods remain disputed.
+Cruzeiro|1966|1966|4-3-3|fluid|onetwo tempo dribble playmaker|Tostão and Dirceu Lopes combine at a speed Santos could not follow.|Youth and an open defence.
+Cruzeiro|2003|2003|4-3-1-2|passmove|playmaker overlap setpiece|Alex passes, shoots and decides everything.|Dependent on one playmaker.
+Palmeiras|1973|1973|4-3-3|passmove|playmaker build onetwo|Ademir da Guia seems slow, yet sets the speed of every match.|Quick, physical opponents.
+Palmeiras|2021|2021|4-3-3|lowblock|counter longball man|Abel Ferreira prepares each rival in detail and breaks fast.|They struggled to break down deep teams.
+Boca Juniors|1977|1977|4-3-3|lowblock|man press secondball longball|Lorenzo’s tough team, with Gatti as an adventurous goalkeeper.|Few goals.
+Boca Juniors|2000|2003|4-3-1-2|lowblock|playmaker counter man secondball|Bianchi’s team closes the game. In 2000 Riquelme hides the ball and Palermo finishes. In 2003 Tevez carries it.|When their playmaker was marked, they waited for penalties.
+Flamengo|1981|1981|4-3-3|fluid|playmaker overlap onetwo rotate|Zico arrives, Júnior and Leandro play like midfielders, and the ball never stops.|Space behind the full-backs.
+Flamengo|2019|2019|4-4-2|gegen|press rotate tempo overlap offside|Jesus’s high line and pressing. Arrascaeta and Éverton Ribeiro create for Gabriel and Bruno Henrique.|Balls behind the line.
+Grêmio|1983|1983|4-3-3|direct|dribble counter man|Renato dribbles on the right and wins the world final with two goals.|Fewer ideas on the other side.
+Hellas Verona|1985|1985|3-5-2|midblock|counter libero longball|Bagnoli’s well-balanced team. Briegel runs, and Elkjær fights alone against defences.|A small squad.
+Everton|1985|1985|4-4-2|direct|cross press secondball onetwo|Kendall’s balanced team. Reid and Bracewell win it, and Sheedy and Steven supply Sharp and Gray.|They never got their European Cup chance because English clubs were banned.
+Napoli|1987|1987|1-4-3-2 (catenaccio type)|midblock|free dribble libero counter playmaker|Eight players protect Maradona’s freedom.|Marking Maradona with two players, if you dared.
+Napoli|2018|2018|4-3-3|tikitaka|onetwo thirdman build press tempo|Sarri’s one-touch passing overloads the left, then finds Callejón behind on the right.|Little rotation and tired legs in spring.
+Napoli|2023|2023|4-3-3|positional|press dribble build cross switch|Spalletti’s team. Lobotka turns away from pressure, Kvaratskhelia dribbles and Osimhen attacks the cross.|Milan’s counters in the Champions League.
+Colo-Colo|1991|1991|3-5-2|midblock|counter press|Jozić’s modern 3-5-2 presses wide and breaks quickly.|Limited depth.
+São Paulo|1993|1993|4-3-1-2|fluid|rotate onetwo overlap counter|Telê Santana lets technique lead. Müller, Cafu, Leonardo and Cerezo change positions.|They lost Raí in 1993.
+São Paulo|2005|2005|3-5-2|midblock|setpiece man counter|Three defenders, strong wing-backs and a goalkeeper who scores free kicks.|They created less than Liverpool, but won.
+Parma|1993|1993|5-3-2|midblock|counter overlap onetwo|Scala’s wing-backs run all day, and Asprilla improvises.|Few alternatives to the front two.
+Vélez Sarsfield|1994|1994|4-4-2|lowblock|counter man setpiece press|Bianchi’s method: concede nothing, press the error and trust Chilavert.|They rarely dominated the ball.
+Lazio|2000|2000|4-4-1-1|midblock|cross laterun switch|Eriksson’s rich midfield of Verón, Nedvěd, Simeone and Conceição.|Too many stars for the same spaces.
+Galatasaray|2000|2000|4-4-2|gegen|press playmaker tempo|Terim’s team presses with courage, and Hagi decides.|Discipline. Hagi was sent off in the UEFA Cup final.
+Sevilla|2006|2006|4-4-2|vertical|wing overlap counter cross tempo|Juande Ramos’s team flies down both sides with Alves, Navas and Adriano.|The space behind Alves.
+Sevilla|2015|2015|4-2-3-1|midblock|counter playmaker man|Emery’s plan for every rival, Banega’s passing and Bacca’s runs.|Key players were sold almost every summer.
+Al Ahly|2006|2006|3-5-2|midblock|playmaker laterun press|Manuel José’s 3-4-3 and 3-5-2 team, with Aboutrika between the lines.|Detailed tactical records are limited.
+Corinthians|2012|2012|4-2-3-1|lowblock|press man counter secondball|Tite’s team conceded four goals in the whole Libertadores.|Few goals of their own.
+Leicester City|2016|2016|4-4-2|lowblock|counter longball tempo dribble|Kanté wins it, Drinkwater plays it long first time, and Vardy is gone. Mahrez adds the trick.|Teams that left them the ball.
+Atlético Nacional|2016|2016|4-2-3-1|positional|build dribble rotate|Rueda’s team builds short and attacks with young wingers.|Players were sold at once.
+Al Hilal|2024|2024|4-2-3-1|positional|build cross switch press|Jesus’s dominant team, with Neves passing and Mitrović heading.|Individual quality at Asian level was far above most rivals.
+Urawa Red Diamonds|2022|2022|4-4-2|midblock|build counter cross|Skorża’s disciplined team defended the two-legged final well.|Few goals.
+TP Mazembe|2010|2010|4-3-3|direct|counter dribble tempo|Fast, strong and fearless. They were the first African team in a Club World Cup final.|Inter’s experience in that final.
+Atlético Madrid|1974|1974|4-4-2|midblock|man counter setpiece|Hard, closed and dangerous from free kicks.|They were seconds from winning the 1974 final.
+Derby County|1973|1973|4-3-3|passmove|build man press|Clough and Taylor’s team passes from the back through McFarland and Todd.|Juventus and a disputed refereeing story in Turin.
+Galatasaray|1989|1989|3-5-2|midblock|counter cross|Denizli’s team plays for Tanju Çolak’s finishing.|Steaua’s technique.
+Spartak Moscow|1991|1991|4-4-2|passmove|onetwo thirdman tempo rotate|Romantsev’s short passing and walls, in the Spartak tradition.|Marseille’s power.
+IFK Göteborg|1986|1993|4-4-2|midblock|offside counter cross press|Swedish 4-4-2 with zonal lines, the school that Eriksson and Houghton began.|Penalties in Barcelona in 1986.
+Újpest|1974|1974|4-3-3|wing|wing dribble cross|Fazekas, Bene, Dunai and Zámbó form one of Europe’s best forward lines.|Bayern’s strength.
+Dukla Prague|1967|1967|4-2-4|passmove|playmaker dribble onetwo|Masopust glides past men with his slalom and leads an experienced team.|They were at the end of a cycle.
+Zürich|1977|1977|1-3-3-3 (libero)|midblock|libero playmaker counter|Botteron and Kuhn create in front of a marking defence.|Liverpool’s pace.
+Dinamo București|1984|1984|4-4-2|midblock|man counter|A tough, experienced team.|The semi-final with Liverpool was a battle.
+Porto|1994|1994|4-3-3|midblock|man counter setpiece|Robson’s Porto keeps a hard defence, with Domingos and Kostadinov in front.|Barcelona at the Camp Nou.
+Inter Milan|2024|2024|3-5-2|positional|rotate wing switch counter laterun|Inzaghi’s centre-backs join the attack, the wing-backs meet at the far post and the whole team changes places without losing its shape.|Space behind the centre-backs who go forward.
+Dynamo Kyiv|1986|1986|4-4-2|total|rotate press counter tempo laterun|Lobanovskyi plans movements like a science: several players change places at full speed and arrive in the box together.|A tired team loses its timing.
+Liverpool|1988|1988|4-4-1-1|passmove|onetwo wing dribble press playmaker|Barnes dribbles, Beardsley links and Aldridge finishes, on top of the old pass and move.|Wimbledon made the 1988 cup final physical and direct.
+Roma|2001|2001|3-4-1-2|direct|wing playmaker man counter cross|Capello’s strong back line frees Totti behind two strikers, with Cafu and Candela running the sides.|Space behind the wing-backs.
+Internacional|1976|1976|4-3-3|fluid|laterun press setpiece rotate|Minelli’s team joins strength and technique: Figueroa commands the defence and Falcão arrives from midfield.|Detailed match footage is scarce, so much is unknown.
+Nacional|1971|1971|4-3-3|midblock|man cross counter setpiece|A hard, experienced team with Artime finishing in the box.|Detailed descriptions are scarce.
+Olimpia|1979|1979|4-4-2|midblock|counter man press secondball|Cubilla’s compact team runs hard, defends together and attacks quickly.|Detailed descriptions are scarce.
+Borussia Mönchengladbach|1971|1971|4-3-3|vertical|counter playmaker tempo setpiece laterun|Weisweiler’s young team wins the ball and sprints forward, with Netzer’s long passes starting it.|They could leave too much space when they all attacked.
+Milan|1951|1951|3-2-2-3 (WM)|wmcounter|playmaker longball cross laterun|Gren and Liedholm think, and Nordahl finishes.|Little detail survives about their defending.
+Fluminense|2023|2023|4-2-3-1|fluid|free rotate onetwo build dribble|Diniz lets players gather around the ball and leave their positions to combine in small spaces.|A lost ball near the crowd leaves the rest of the field open.
