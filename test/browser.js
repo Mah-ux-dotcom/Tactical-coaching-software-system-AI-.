@@ -2,7 +2,7 @@
 const {chromium}=require('playwright'),path=require('path'),out=process.argv[2];
 (async()=>{const b=await chromium.launch(),errs=[];
  const run=async(vp,label,combos)=>{const p=await b.newPage({viewport:vp,reducedMotion:'reduce'});await p.route(/^https?:/,r=>r.abort());
-  p.on('pageerror',e=>errs.push(label+': '+e.stack));await p.goto('file://'+path.resolve(__dirname,'../game/index.html'));
+  p.on('pageerror',e=>errs.push(label+': '+e.stack));await p.goto('file://'+path.resolve(__dirname,'../game/index.html'));await p.click('#tabs [data-t=duels]');
   let slow=0,rounds=0;for(const [k,side] of combos){await p.evaluate(([k,s])=>FTC.start(k,s,4242),[k,side]);
    for(let i=0;i<8;i++){await p.waitForFunction(()=>!document.getElementById('hint').disabled||!document.getElementById('end').hidden,null,{timeout:20000});
     if(await p.isVisible('#end'))break;const own=await p.$$('#acts [data-p]');

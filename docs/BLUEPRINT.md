@@ -640,6 +640,39 @@ Built in `game/`: 14 situations (8 one-against-one, 6 two-against-two), playable
 
 Build with `python3 tools/build_game.py`. Test with `node test/principles.js`, `test/run.sh` and `node test/browser.js`.
 
+## Phase 2 status: the 11v11 game and coach
+
+Everything runs in one page, `game/index.html`.
+
+| Part | What it does | Files |
+|---|---|---|
+| Team engine | 22 players, both sides planned together, same seed gives the same result | `game/team.js` |
+| Systems | 38 formations kept separate from 14 philosophies | `game/formations.js`, `data/formations.txt` |
+| Scenario library | 13 positions and 24 team problem types, built from templates and checked by simulation | `game/scenarios.js`, `game/library.js` |
+| Match | Team A against Team B in phases, up to three orders per move, tactics per phase of play, an opponent that adapts | `game/app.js` |
+| History | 41 teams with links to sources, and a note on what the sources dispute | `game/history.js` |
+| Plays | 20 animated demonstrations | `game/plays.js` |
+| Ask the coach | Language model that explains the engine's facts. It never sets a grade | `game/app.js` |
+
+**How the defence thinks, each move:** read which receiver would hurt most, send one player on a path that hides that pass, cover behind them, close exits in a trap or counter-press, mark by danger, lean into passing lanes, and move the back line together. Every defender carries a readable reason.
+
+**How a scenario is accepted:** its options are simulated, then simulated again with different random numbers. It is kept only if the choice matters and both runs agree.
+
+**Engine estimates are calibrated against the engine itself** (`test/calibrate.js`), not against real tracking data.
+
+**Still open**
+
+- No coach has checked the grades.
+- Running, tackling and passing numbers are hand-set. Tracking data could calibrate them.
+- Situations come from 27 templates, varied by system, zone, pressure and match state. They are not written by hand.
+- History facts were read from search summaries of the linked articles, not the full texts. Thirteen formations have no checked example yet.
+- Real footage is linked as a search, not embedded.
+- Set pieces, substitutions, fatigue and individual player ratings are not simulated.
+
+**Build:** `node tools/build_library.js` (slow, uses every core), `node tools/build_matchups.js`, then `python3 tools/build_game.py`. The library must be rebuilt after any change to `team.js` or `scenarios.js`.
+
+**Test:** `node test/team.js`, `node test/calibrate.js`, `node test/match.js`, `node test/library.js`, `node test/app.js phone`, `node test/app.js wide`, plus the duel tests above.
+
 ## Research references
 
 - Expected threat: [socceraction documentation](https://socceraction.readthedocs.io/en/latest/documentation/valuing_actions/xT.html); [comparison with VAEP, KU Leuven](https://dtai.cs.kuleuven.be/sports/blog/valuing-on-the-ball-actions-in-soccer-a-critical-comparison-of-xt-and-vaep)
