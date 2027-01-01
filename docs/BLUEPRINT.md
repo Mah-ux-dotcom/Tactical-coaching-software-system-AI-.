@@ -695,7 +695,7 @@ Everything runs in one page, `game/index.html`.
 - Team identities are our reading. 27 teams are marked as having thin evidence.
 - Line-ups outside finals show a typical eleven, not a specific match.
 
-**Measured** (`test/legends.js`): each tested habit changes decisions in the expected direction, and team styles differ. Barcelona 2011 play long against a press about 2% of the time and Wolves 1954 about 82%. These are results inside this engine, not statistics from real matches. In 240 random situations, all were built and 5 had no clear best answer.
+**Measured** (`test/legends.js`): each tested habit changes decisions in the expected direction, and team styles differ. Barcelona 2011 play long against a press about 3% of the time and Wolves 1954 about 82%. These are results inside this engine, not statistics from real matches. In 240 random situations, all were built and 5 had no clear best answer.
 
 **Still open:** no coach has checked the identities, habits or grades.
 
