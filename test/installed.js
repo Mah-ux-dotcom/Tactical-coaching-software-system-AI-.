@@ -1,0 +1,18 @@
+// Checks the two installable apps without internet. Usage: node test/installed.js (after tools/build_app.py)
+const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), root = path.join(__dirname, '..'), out = process.argv[2]; let bad = 0; const ok = (m, c) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) bad++; };
+const TYPE = { html: 'text/html', js: 'text/javascript', png: 'image/png', webmanifest: 'application/manifest+json' };
+const play = async (p, name) => { // a real situation from the first tap to the grade
+  for (const t of ['match', 'training', 'systems', 'teams', 'plays', 'duels']) { await p.click(`#tabs [data-t=${t}]`); if ((await p.innerText('body')).length < 500) ok(`${name}: ${t} opens`, false); }
+  await p.click('#tabs [data-t=teams]'); await p.evaluate(() => { FTC2.legendTeam(Legends.teams.find(t => Legends.title(t) === 'Barcelona 2011').id); FTC2.legendPlayer(FTC2.state.Cur.t.xi.findIndex(x => x && x.n === 'Lionel Messi')); });
+  await p.click('text=Train as Messi'); await p.waitForSelector('#pn [data-c]'); await p.click('#pn [data-c="0"]'); await p.click('#pn [data-a=tplay]'); await p.waitForFunction(() => /^(Best|Strong|Risky|Weak|Good|Poor|Playable|Mistake|Okay|OK)/.test(document.querySelector('#pn').innerText) || localStorage.ftc2, null, { timeout: 15000 });
+  ok(`${name}: a Messi situation is played and saved`, await p.evaluate(() => !!localStorage.ftc2)); await p.evaluate(() => document.fonts.ready); ok(`${name}: the fonts are inside the app`, await p.evaluate(() => [...document.fonts].some(f => f.family.includes('Barlow') && f.status === 'loaded')));
+};
+(async () => {
+  const b = await chromium.launch(), srv = http.createServer((q, r) => { const f = path.join(root, 'docs/app', q.url.split('?')[0].replace(/^\/app\//, '') || 'index.html'); fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': TYPE[f.split('.').pop()] }); r.end(d); }); }); await new Promise(r => srv.listen(0, r)); const url = `http://localhost:${srv.address().port}/app/`;
+  const phone = { viewport: { width: 390, height: 844 } }, watch = p => { const e = [], n = []; p.on('pageerror', x => e.push(x.message)); p.on('request', q => { if (/^https/.test(q.url())) n.push(q.url()); }); return { e, n }; };
+  let c = await b.newContext(phone), p = await c.newPage(), w = watch(p); await p.goto(url); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(500);
+  const cdp = await c.newCDPSession(p), errs = (await cdp.send('Page.getInstallabilityErrors')).installabilityErrors, man = await cdp.send('Page.getAppManifest'); ok('web app: the browser can install it ' + JSON.stringify(errs), !errs.filter(x => x.errorId !== 'in-incognito').length && !man.errors.length);
+  srv.closeAllConnections(); await new Promise(r => srv.close(r)); await p.goto(url); ok('web app: opens with the server gone', await p.isVisible('#tabs')); await play(p, 'web app'); await p.goto(url); ok('web app: progress is still there', await p.evaluate(() => !!localStorage.ftc2)); ok('web app: no errors and no requests ' + w.e + w.n, !w.e.length && !w.n.length); if (out) await p.screenshot({ path: out + '/app-web.png' }); await c.close();
+  const f = path.join(root, 'build/assets/index.html'); if (fs.existsSync(f)) { c = await b.newContext(phone); await c.setOffline(true); p = await c.newPage(); w = watch(p); await p.goto('file://' + f); await play(p, 'Android page'); ok('Android page: no errors and no requests ' + w.e + w.n, !w.e.length && !w.n.length); }
+  await b.close(); process.exit(bad ? 1 : 0);
+})();
